@@ -4,7 +4,7 @@ description: 猫疱疹病毒与杯状病毒造成的上呼吸道疾病、何时�
 en: Feline upper respiratory infection
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -111,8 +111,15 @@ sources:
 
 ## 可以问兽医的问题
 
-- 这次比较像急性病毒感染，还是已经超过 10 天、需要找息肉、异物或肿瘤。分界用的是症状时间和治疗反应，不是单一次 PCR。[^iscaid-uri-2017|Definitions and Causes][^iscaid-uri-2017|Diagnosis of Chronic Bacterial Upper Respiratory Infection (>10 Days of Duration)]
-- 有没有需要抗生素的条件：发烧、精神差或不吃，加上黏脓性分泌物。只有浆液性分泌物时，指南不建议用。[^iscaid-uri-2017|Treatment of Suspected Acute Bacterial Upper Respiratory Infection]
-- 眼睛是不是疱疹病毒的溃疡，要不要用抗病毒药，而不是只点抗生素药水。[^abcd-fhv-2026|Key points]
-- 这只猫的核心疫苗是否涵盖疱疹病毒和杯状病毒，以及疫苗不能阻止杯状病毒感染和排毒。[^abcd-fhv-2026|Key points][^abcd-fcv-2025|General recommendations on vaccine type and vaccination protocol]
-- 若是多猫家庭，消毒剂是否有效对抗杯状病毒。许多常见消毒剂无效。[^abcd-fcv-2025|Key points]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+这些问题是给就诊时用的。它们不是诊断，也不代替本页前面的说明。
+
+- 这次比较像短期的急性感染，还是已经拖比较久、要找其他原因？
+- 现在有没有需要考虑抗生素的情况？
+- 眼睛的问题是不是需要抗病毒处理，而不只是抗生素药水？
+- 这只猫的核心疫苗涵盖哪些呼吸道病毒？疫苗做不到的是什么？
+- 如果家里有好几只猫，消毒和隔开要怎么做？
+
+<!-- nonclaim-end -->

@@ -4,7 +4,7 @@ description: 猫慢性龈口炎的症状、检查、拔牙与后续治疗、在�
 en: Feline chronic gingivostomatitis
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: soon
 sources:
@@ -127,6 +127,21 @@ sources:
 - 「打一针类固醇就是治疗计划。」2023 年回顾所引的系列里，糖皮质激素带来的缓解并不常见，长期使用可以造成糖尿病，作者也不建议在没有手术时做免疫抑制。[^soltero-2023|Immunosuppressive therapy]
 - 「这和牙吸收是同一个病。」牙吸收和牙周炎在同一批猫身上很常见。它们会改变拔牙计划。它们不是这个黏膜疾病的定义。[^lee-2020|Feline Chronic Gingivostomatitis and Periodontitis][^soltero-2023|Surgical management]
 - 「杯状病毒检测阳性就等于诊断。」杯状病毒与这个病有关联，没有这个病的猫也可以测到。接种实验没有证明因果。[^lee-2020|Potential Viral Causes][^soltero-2023|Current knowledge of the etiology of FCGS]
+
+## 可以问兽医的问题
+
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+这些问题是给就诊时用的。它们不是诊断，也不代替本页前面的说明。
+
+- 发炎主要在后面的口腔，还是也有牙吸收或牙周病要一起处理？
+- 建议的手术范围是后排的前臼齿和臼齿，还是更广？依据是什么？
+- 拔牙之后如果还痛，下一步怎么安排止痛？
+- 抗生素或糖皮质激素在这个病扮演什么角色？它们能不能取代拔牙？
+- 怎么判断生活质量，以及什么时候要再谈治疗目标？
+
+<!-- nonclaim-end -->
 
 <!-- nonclaim-start -->
 

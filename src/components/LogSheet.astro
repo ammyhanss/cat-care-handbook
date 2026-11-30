@@ -1,0 +1,156 @@
+---
+import { copyFor } from '../i18n/ui';
+
+const copy = copyFor(Astro.locals.starlightRoute.lang);
+const locale = Astro.locals.starlightRoute.locale;
+const base = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const urgentHref = `${base}${locale ? `${locale}/` : ''}urgent/`;
+const fields = [
+  ['date', copy.logDate, 'date'],
+  ['food', copy.logFood, 'text'],
+  ['water', copy.logWater, 'text'],
+  ['urine', copy.logUrine, 'text'],
+  ['stool', copy.logStool, 'text'],
+  ['vomit', copy.logVomit, 'text'],
+  ['weight', copy.logWeight, 'text'],
+  ['behaviour', copy.logBehaviour, 'text'],
+  ['meds', copy.logMeds, 'text'],
+] as const;
+const blankRows = 7;
+---
+
+<div class="log-tool" data-log-tool data-storage-key="cat-care-handbook-log-v1" data-clear-confirm={copy.logClearConfirm}>
+  {copy.logIntro.map((paragraph) => <p>{paragraph}</p>)}
+  <p>
+    <a href={urgentHref}>{copy.urgentMore}</a>
+  </p>
+  <p class="log-storage-note">{copy.logStorageNote}</p>
+  <div class="log-actions no-print">
+    <button type="button" data-log-add>{copy.logAdd}</button>
+    <button type="button" data-log-print>{copy.logPrint}</button>
+    <button type="button" data-log-clear>{copy.logClear}</button>
+  </div>
+  <div class="log-scroll">
+    <table class="log-table">
+      <thead>
+        <tr>
+          {fields.map(([, label]) => (
+            <th scope="col">{label}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody data-log-body>
+        {Array.from({ length: blankRows }, () => (
+          <tr>
+            {fields.map(([name, label, kind]) => (
+              <td>
+                <input type={kind} name={name} aria-label={label} autocomplete="off" />
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="log-med-hint">{copy.logMedHint}</p>
+</div>
+
+<script>
+  const root = document.querySelector('[data-log-tool]');
+  if (root instanceof HTMLElement) {
+    const key = root.dataset.storageKey || 'cat-care-handbook-log-v1';
+    const body = root.querySelector('[data-log-body]');
+    const fields = ['date', 'food', 'water', 'urine', 'stool', 'vomit', 'weight', 'behaviour', 'meds'];
+    const labels = fields.map((name) => {
+      const sample = body?.querySelector(`input[name="${name}"]`);
+      return sample instanceof HTMLInputElement ? sample.getAttribute('aria-label') || name : name;
+    });
+    const kinds = fields.map((name) => (name === 'date' ? 'date' : 'text'));
+
+    function emptyRow() {
+      return Object.fromEntries(fields.map((name) => [name, '']));
+    }
+
+    function readRows() {
+      if (!(body instanceof HTMLElement)) return [];
+      return [...body.querySelectorAll('tr')].map((row) => {
+        const record = emptyRow();
+        for (const name of fields) {
+          const input = row.querySelector(`input[name="${name}"]`);
+          record[name] = input instanceof HTMLInputElement ? input.value : '';
+        }
+        return record;
+      });
+    }
+
+    function makeRow(record) {
+      const row = document.createElement('tr');
+      fields.forEach((name, index) => {
+        const cell = document.createElement('td');
+        const input = document.createElement('input');
+        input.type = kinds[index];
+        input.name = name;
+        input.autocomplete = 'off';
+        input.setAttribute('aria-label', labels[index]);
+        input.value = record?.[name] ? String(record[name]) : '';
+        input.addEventListener('input', save);
+        cell.append(input);
+        row.append(cell);
+      });
+      return row;
+    }
+
+    function render(rows) {
+      if (!(body instanceof HTMLElement)) return;
+      body.replaceChildren();
+      const list = rows.length ? rows : Array.from({ length: 7 }, emptyRow);
+      for (const record of list) body.append(makeRow(record));
+    }
+
+    function save() {
+      try {
+        localStorage.setItem(key, JSON.stringify(readRows()));
+      } catch {
+        /* Storage can be unavailable. The sheet still prints. */
+      }
+    }
+
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed) && parsed.length) render(parsed);
+      }
+    } catch {
+      /* Keep the blank rows already in the page. */
+    }
+
+    if (body instanceof HTMLElement) {
+      for (const input of body.querySelectorAll('input')) {
+        input.addEventListener('input', save);
+      }
+    }
+
+    root.querySelector('[data-log-add]')?.addEventListener('click', () => {
+      if (body instanceof HTMLElement) body.append(makeRow(emptyRow()));
+      save();
+    });
+
+    root.querySelector('[data-log-print]')?.addEventListener('click', () => {
+      window.print();
+    });
+
+    root.querySelector('[data-log-clear]')?.addEventListener('click', () => {
+      const message = root.dataset.clearConfirm || '';
+      if (message && !window.confirm(message)) return;
+      try {
+        localStorage.removeItem(key);
+      } catch {
+        /* Ignore a blocked store and still clear the sheet. */
+      }
+      render([]);
+    });
+  }
+</script>

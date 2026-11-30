@@ -4,7 +4,7 @@ description: Lower urinary tract signs in cats, idiopathic cystitis, stones, and
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: emergency
 sources:
@@ -121,8 +121,15 @@ If stones are only removed and the conditions that formed them are not dealt wit
 
 ## Questions to ask your vet
 
-- Whether this episode is obstruction, stones, infection, or idiopathic cystitis after those have been excluded. The signs themselves do not separate them.[^icatcare-lutd-2025|Presenting signs of lower urinary tract diseases][^icatcare-lutd-2025|Diagnosis]
-- If this is a male cat and there is very little urine, whether emergency care is needed now rather than an appointment next week. Obstruction can be fatal.[^icatcare-lutd-2025|Introduction][^icatcare-lutd-2025|Triage]
-- How the composition of a stone is judged, whether struvite should be dissolved first, or whether calcium oxalate needs to be removed. The prevention diets for the two stones go in opposite directions: struvite is acidified, and calcium oxalate avoids acidification.[^acvim-urolith-2016|Recommendation 1.1 Struvite Uroliths should be Medically Dissolved][^acvim-urolith-2016|Recommendation 3.3 To Minimize Calcium Oxalate Urolith Recurrence, Decrease Urine Concentration, Avoid Urine Acidification, and Avoid Diets with Excessive Protein Content]
-- Which of the litter-box number, location, and cleaning frequency needs to change at home. The recommendation is one box per cat plus one more, scooped at least once a day.[^icatcare-lutd-2025|Litter tray management]
-- Which analgesic to use, and how to give it, so that a cat who is already tense is not threatened further. The stress of giving medicine by mouth is counted as part of treatment.[^icatcare-lutd-2025|Pharmacological interventions]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- Is this episode obstruction, stones, infection, or idiopathic cystitis after those are excluded?
+- If little urine is being passed, is this an emergency visit or a booked appointment?
+- If there are stones, how is the composition judged, and is the plan dissolution or removal?
+- What should change about the number, place, or cleaning of the litter boxes?
+- How will pain relief be given so that giving it does not make a tense cat more threatened?
+
+<!-- nonclaim-end -->

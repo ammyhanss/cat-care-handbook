@@ -10,6 +10,9 @@ const prefix = locale ? `${locale}/` : '';
 ---
 
 <section class="urgent" aria-labelledby="urgent-title">
+  <p class="urgent-more urgent-more-top">
+    <a class="urgent-cta" href={`${base}${prefix}urgent/`}>{copy.urgentMore}</a>
+  </p>
   <h2 id="urgent-title">{copy.urgentTitle}</h2>
   <p>{copy.urgentLead}</p>
   <ol>

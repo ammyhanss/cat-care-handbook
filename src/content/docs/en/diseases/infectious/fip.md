@@ -4,7 +4,7 @@ description: How feline infectious peritonitis presents, why a coronavirus antib
 en: Feline infectious peritonitis
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -125,6 +125,21 @@ Eye and nervous-system disease can improve. The update includes a photographed c
 - "An internet chart is the same as a prescribed course." Unregulated products vary in content, and the amount has to be recalculated as weight changes.[^abcd-2026|1. Introduction][^abcd-2026|Table 1]
 - "If one cat has FIP, every cat in the house will get it." Enteric coronavirus spreads easily. FIP develops in a minority, and the mutated viruses in housemates are usually genetically distinct.[^aafp-2022|Epidemiology of feline coronavirus infection][^aafp-2022|Pathogenesis of FIP][^aafp-2022|Signalment and history]
 - "Steroids are the main treatment." They are not an effective sole treatment. Median survival in the prednisolone reports cited by ABCD was measured in days.[^abcd-2026|3.1. Glucocorticoids]
+
+## Questions to ask your vet
+
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- Which tests support the current assessment, rather than an antibody result or a blood PCR alone?
+- Which antiviral is being used, and is it being given under veterinary supervision?
+- When is the return visit to look at the response, and who recalculates the amount if the weight changes?
+- If there is chest fluid, or eye or neurologic signs, what is different about the plan?
+- What, if anything, should be done for the other cats, and what should prompt a new assessment for possible relapse?
+
+<!-- nonclaim-end -->
 
 <!-- nonclaim-start -->
 

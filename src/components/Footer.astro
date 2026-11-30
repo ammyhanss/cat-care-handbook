@@ -1,5 +1,6 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
+import PageProvenance from './PageProvenance.astro';
 import { copyFor } from '../i18n/ui';
 
 const copy = copyFor(Astro.locals.starlightRoute.lang);
@@ -12,6 +13,7 @@ const aboutHref = `${base}${prefix}about/`;
 const repo = 'https://github.com/ammyhanss/cat-care-handbook/blob/main';
 ---
 
+<PageProvenance />
 <div class="handbook-footer" data-pagefind-ignore>
   <p>{copy.footerDisclaimer}</p>
   <ul>

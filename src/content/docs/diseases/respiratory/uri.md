@@ -4,7 +4,7 @@ description: 貓疱疹病毒與卡里西病毒造成的上呼吸道疾病、何�
 en: Feline upper respiratory infection
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -111,8 +111,15 @@ sources:
 
 ## 可以問獸醫的問題
 
-- 這次比較像急性病毒感染，還是已經超過 10 天、需要找息肉、異物或腫瘤。分界用的是症狀時間和治療反應，不是單一次 PCR。[^iscaid-uri-2017|Definitions and Causes][^iscaid-uri-2017|Diagnosis of Chronic Bacterial Upper Respiratory Infection (>10 Days of Duration)]
-- 有沒有需要抗生素的條件：發燒、精神差或不吃，加上黏膿性分泌物。只有漿液性分泌物時，指南不建議用。[^iscaid-uri-2017|Treatment of Suspected Acute Bacterial Upper Respiratory Infection]
-- 眼睛是不是疱疹病毒的潰瘍，要不要用抗病毒藥，而不是只點抗生素藥水。[^abcd-fhv-2026|Key points]
-- 這隻貓的核心疫苗是否涵蓋疱疹病毒和卡里西病毒，以及疫苗不能阻止卡里西病毒感染和排毒。[^abcd-fhv-2026|Key points][^abcd-fcv-2025|General recommendations on vaccine type and vaccination protocol]
-- 若是多貓家庭，消毒劑是否有效對抗卡里西病毒。許多常見消毒劑無效。[^abcd-fcv-2025|Key points]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+這些問題是給就診時用的。它們不是診斷，也不代替本頁前面的說明。
+
+- 這次比較像短期的急性感染，還是已經拖比較久、要找其他原因？
+- 現在有沒有需要考慮抗生素的情況？
+- 眼睛的問題是不是需要抗病毒處理，而不只是抗生素藥水？
+- 這隻貓的核心疫苗涵蓋哪些呼吸道病毒？疫苗做不到的是什麼？
+- 若家裡有好幾隻貓，消毒和隔開要怎麼做？
+
+<!-- nonclaim-end -->

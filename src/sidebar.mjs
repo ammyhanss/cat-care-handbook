@@ -11,6 +11,7 @@ const group = (label, en, zhCN, ja, items, collapsed = false) =>
 
 export const sidebar = [
   link('立刻就醫', 'See a vet now', '立刻就医', '直ちに受診', 'urgent'),
+  link('每日記錄', 'Daily log', '每日记录', '毎日の記録', 'log'),
   group('新手養貓指引', 'First-time cat owner guide', '新手养猫指南', 'はじめて猫を飼う人へ', [
     link('簡介', 'About this guide', '简介', 'この案内', 'guide'),
     link('接貓回家之前', 'Before you bring a cat home', '接猫回家之前', '猫を迎える前に', 'guide/before-arrival'),
@@ -106,4 +107,6 @@ export const sidebar = [
     true,
   ),
   link('關於本站', 'About', '关于本站', 'このサイトについて', 'about'),
+  link('已知的分歧', 'Known controversies', '已知的分歧', '分かっている不一致', 'controversies'),
+  link('更正與變更', 'Corrections and changes', '更正与变更', '訂正と変更', 'corrections'),
 ];

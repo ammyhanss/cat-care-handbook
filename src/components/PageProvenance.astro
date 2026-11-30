@@ -1,0 +1,72 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import matter from 'gray-matter';
+import { evidenceLimitedBlocks } from '../citations.mjs';
+import { copyFor } from '../i18n/ui';
+
+const copy = copyFor(Astro.locals.starlightRoute.lang);
+const entry = Astro.locals.starlightRoute.entry;
+const data = (entry?.data ?? {}) as {
+  last_verified?: string;
+  last_updated?: string;
+  status?: string;
+  sources?: Array<{
+    id?: string;
+    title?: string;
+    authors?: string;
+    year?: number;
+    tier?: number;
+    url?: string;
+    doi?: string;
+  }>;
+};
+const id = String(entry?.id ?? '');
+const sourceFile = ['.md', '.mdx']
+  .map((ext) => path.join(process.cwd(), 'src/content/docs', `${id}${ext}`))
+  .find((candidate) => fs.existsSync(candidate));
+const body = sourceFile ? matter(fs.readFileSync(sourceFile, 'utf8')).content : '';
+const limits = evidenceLimitedBlocks(body);
+const sources = Array.isArray(data.sources) ? data.sources : [];
+const show = Boolean(data.last_verified || sources.length || limits.length);
+---
+
+{
+  show && (
+    <section class="page-provenance" data-pagefind-ignore>
+      <h2>{copy.provenanceTitle}</h2>
+      {data.last_verified && (
+        <p>
+          {copy.provenanceVerified}: {data.last_verified}
+          {data.last_updated ? `. ${copy.updatedLabel}: ${data.last_updated}.` : '.'}{' '}
+          {data.status === 'literature-checked' ? copy.notVetReviewed : ''}
+        </p>
+      )}
+      {sources.length ? (
+        <ul>
+          {sources.map((source) => {
+            const href = source.url || (source.doi ? `https://doi.org/${source.doi}` : '');
+            return (
+              <li>
+                {source.authors} ({source.year}). {source.title}. {copy.provenanceTier} {source.tier}.{' '}
+                {href && <a href={href}>{href}</a>}
+              </li>
+            );
+          })}
+        </ul>
+      ) : (
+        <p>{copy.provenanceNoSources}</p>
+      )}
+      <h3>{copy.provenanceLimitsTitle}</h3>
+      {limits.length ? (
+        <ul>
+          {limits.map((limit) => (
+            <li>{limit.length > 420 ? `${limit.slice(0, 420)}…` : limit}</li>
+          ))}
+        </ul>
+      ) : (
+        <p>{copy.provenanceNoLimits}</p>
+      )}
+    </section>
+  )
+}

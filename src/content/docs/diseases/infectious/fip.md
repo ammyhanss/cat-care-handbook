@@ -4,7 +4,7 @@ description: 貓傳染性腹膜炎的表現、為什麼冠狀病毒抗體不能�
 en: Feline infectious peritonitis
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -125,6 +125,21 @@ GS-441524 的泌尿結石非常少見，而且主要出現在未受管制的注�
 - 「網路上的劑量表和獸醫處方相同。」未受管制的產品含量不一致，而且體重改變時必須重新計算用量。[^abcd-2026|1. Introduction][^abcd-2026|Table 1]
 - 「一隻貓得了 FIP，家裡每一隻都會得。」腸道型冠狀病毒很容易傳播。FIP 只發生在少數貓，同住病貓的突變病毒通常在基因上彼此不同。[^aafp-2022|Epidemiology of feline coronavirus infection][^aafp-2022|Pathogenesis of FIP][^aafp-2022|Signalment and history]
 - 「類固醇是主要治療。」它們不是有效的單獨治療。ABCD 所引的 prednisolone 報告裡，中位存活是以天計算。[^abcd-2026|3.1. Glucocorticoids]
+
+## 可以問獸醫的問題
+
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+這些問題是給就診時用的。它們不是診斷，也不代替本頁前面的說明。
+
+- 目前的判斷依據哪些檢查，而不是單靠抗體或血液 PCR？
+- 治療用的是哪一種抗病毒藥？是否在獸醫監督下使用？
+- 什麼時候回診看反應？體重改變時，用量由誰重算？
+- 若有胸水，或眼睛、神經的症狀，計畫有什麼不同？
+- 家裡其他貓需要做什麼？什麼情況要當成可能復發，重新評估？
+
+<!-- nonclaim-end -->
 
 <!-- nonclaim-start -->
 

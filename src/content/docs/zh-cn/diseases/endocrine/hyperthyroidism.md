@@ -4,7 +4,7 @@ description: 猫甲状腺功能亢进的表现、T4 要和症状一起看、四�
 en: Feline hyperthyroidism
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -102,8 +102,15 @@ methimazole 和 carbimazole 可以长期单独使用，也可以在手术或放�
 
 ## 可以问兽医的问题
 
-- 总 T4 是一次升高，还是持续升高，有没有同时的典型症状。确诊要两者一起。[^aafp-hyperthyroid-2016|Presenting signs, differential diagnoses and diagnostic confirmation]
-- 治疗前的 IRIS 分期、血压和尿蛋白是什么。肌肉少会让肌酐看起来较低。[^aafp-hyperthyroid-2016|Managing hyperthyroid cats with concurrent CKD]
-- 这只猫适合放射性碘、药物、手术，还是限制碘饮食。不稳定的心脏、肾脏或糖尿病患猫，可能不适合需要隔离的放射性碘。[^aafp-hyperthyroid-2016|Treatment modalities][^aafp-hyperthyroid-2016|Radioactive iodine]
-- 若用药，什么时候复诊抽 T4 和看副作用。大多数猫在 2 到 3 周内 T4 会有变化，严重副作用多在最初 4 到 6 周。[^aafp-hyperthyroid-2016|Medical therapy][^aafp-hyperthyroid-2016|Side effects of methimazole]
-- 治疗之后若肌酐上升，是要补充甲状腺素，还是要同时按慢性肾病处理。故意维持甲状腺毒症不是保护肾脏的方法。[^aafp-hyperthyroid-2016|Managing the cat that is non-azotemic at initiation of treatment for hyperthyroidism]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+这些问题是给就诊时用的。它们不是诊断，也不代替本页前面的说明。
+
+- 总 T4 是一次高，还是持续偏高？同时有没有这个病常见的表现？
+- 治疗前的肾脏分期、血压和尿蛋白是什么？
+- 这只猫比较适合放射性碘、药物、手术，还是限制碘的处方饮食？为什么？
+- 如果用药，什么时候复诊看甲状腺数值和副作用？
+- 治疗后如果肾指标上升，下一步怎么一起看甲状腺和肾脏？
+
+<!-- nonclaim-end -->

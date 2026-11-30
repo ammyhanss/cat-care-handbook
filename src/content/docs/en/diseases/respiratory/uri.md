@@ -4,7 +4,7 @@ description: Upper respiratory disease from feline herpesvirus and calicivirus, 
 en: Feline upper respiratory infection
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -111,8 +111,15 @@ An association between calicivirus and chronic gingivostomatitis has been seen i
 
 ## Questions to ask your vet
 
-- Whether this episode looks more like an acute viral infection, or has already gone past 10 days and needs a search for a polyp, a foreign body, or neoplasia. The dividing line uses how long the signs have lasted and the response to treatment, not a single PCR.[^iscaid-uri-2017|Definitions and Causes][^iscaid-uri-2017|Diagnosis of Chronic Bacterial Upper Respiratory Infection (>10 Days of Duration)]
-- Whether the conditions for an antibiotic are present: fever, lethargy, or not eating, plus mucopurulent discharge. When the discharge is only serous, the guideline does not recommend using one.[^iscaid-uri-2017|Treatment of Suspected Acute Bacterial Upper Respiratory Infection]
-- Whether the eye is a herpesvirus ulcer, and whether an antiviral drug is needed, rather than antibiotic drops alone.[^abcd-fhv-2026|Key points]
-- Whether this cat's core vaccines cover herpesvirus and calicivirus, and that a vaccine cannot stop calicivirus infection and shedding.[^abcd-fhv-2026|Key points][^abcd-fcv-2025|General recommendations on vaccine type and vaccination protocol]
-- In a multi-cat home, whether the disinfectant is effective against calicivirus. Many common disinfectants are not.[^abcd-fcv-2025|Key points]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- Does this look like a short acute infection, or has it gone on long enough to look for another cause?
+- Is there a reason to consider an antibiotic now?
+- Does the eye need antiviral treatment, rather than an antibiotic drop alone?
+- Which respiratory viruses does this cat's core vaccination cover, and what does vaccination not do?
+- If several cats live together, what should change about cleaning and separation?
+
+<!-- nonclaim-end -->

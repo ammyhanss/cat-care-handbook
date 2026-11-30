@@ -43,6 +43,28 @@ type Copy = {
   footerContributing: string;
   footerReviewers: string;
   footerAbout: string;
+  provenanceTitle: string;
+  provenanceVerified: string;
+  provenanceNoSources: string;
+  provenanceLimitsTitle: string;
+  provenanceNoLimits: string;
+  provenanceTier: string;
+  logDate: string;
+  logFood: string;
+  logWater: string;
+  logUrine: string;
+  logStool: string;
+  logVomit: string;
+  logWeight: string;
+  logBehaviour: string;
+  logMeds: string;
+  logStorageNote: string;
+  logAdd: string;
+  logPrint: string;
+  logClear: string;
+  logClearConfirm: string;
+  logMedHint: string;
+  logIntro: string[];
 };
 
 const systems = {
@@ -141,14 +163,13 @@ export const ui: Record<Lang, Copy> = {
     urgentTitle: '立刻就醫',
     urgentLead: '出現下面任一情況，請立刻聯絡獸醫或急診，不要等到隔天，也不要先給人類藥品。',
     urgentItems: [
-      '公貓反覆進砂盆、排尿時叫，或幾乎沒有尿。母貓突然完全排不出尿也一樣緊急。',
-      '張口呼吸，或休息時呼吸很快、很費力。',
-      '後肢突然無力、拖行或癱瘓。',
-      '抽搐，或突然站不起來、失去意識。',
-      '大約 24 小時幾乎沒有進食。',
-      '可能舔到或吃到百合，或接觸狗用滴劑裡的百滅寧、對乙醯胺酚、乙二醇、殺鼠藥。',
-      '倒下，牙齦呈白色、灰色或藍色，或出血止不住。',
-      '反覆嘔吐，同時精神差、肚子脹或痛，或可能吞了線、橡皮筋等異物。',
+      '公貓在砂盆裡用力卻幾乎沒有尿。阻塞幾乎只發生在公貓，而且會致命。',
+      '張口呼吸，或休息時呼吸費力。',
+      '後肢突然無力、疼痛或冰涼。',
+      '第一次抽搐、抽搐不停，或反覆抽搐。倒下或叫不醒。',
+      '可能接觸 Lilium 或 Hemerocallis 屬百合、狗用百滅寧滴劑、對乙醯胺酚、人類的非類固醇消炎藥、乙二醇，或未稀釋的茶樹油。',
+      '停止進食。肝脂質沉積症和不吃有關。營養支持不應晚於停止進食後 3 天，在家沒吃的天數要算進去。',
+      '外傷後呼吸費力或出血，或眼睛突出、角膜裂開、眼睛裡有血。',
     ],
     urgentMore: '看完整的立刻就醫說明',
     diseaseTitle: '疾病',
@@ -175,6 +196,32 @@ export const ui: Record<Lang, Copy> = {
     footerContributing: '如何貢獻',
     footerReviewers: '審核獸醫',
     footerAbout: '關於本站',
+    provenanceTitle: '本頁怎麼寫成的',
+    provenanceVerified: '文獻核對',
+    provenanceNoSources: '本頁沒有列臨床來源。',
+    provenanceLimitsTitle: '標成證據有限的段落',
+    provenanceNoLimits: '本頁沒有標成證據有限的段落。',
+    provenanceTier: '證據等級',
+    logDate: '日期',
+    logFood: '吃了什麼',
+    logWater: '喝水',
+    logUrine: '排尿次數或團數',
+    logStool: '糞便',
+    logVomit: '嘔吐',
+    logWeight: '體重',
+    logBehaviour: '行為備註',
+    logMeds: '給了什麼藥',
+    logStorageNote: '填寫的內容只留在這台瀏覽器的 localStorage，不會送到伺服器。換電腦、換瀏覽器，或清掉網站資料，記錄就會消失。不用儲存的話，直接列印空白表即可。',
+    logAdd: '加一天',
+    logPrint: '列印',
+    logClear: '清除這台瀏覽器裡的記錄',
+    logClearConfirm: '要清除這台瀏覽器裡的每日記錄嗎？這一動作不能復原。',
+    logMedHint: '藥物欄只寫藥名或產品名。不要在這裡寫劑量。這張表不解釋數字，也不建議劑量。',
+    logIntro: [
+      '這張表給就診時帶去，或在家裡留一份。欄位是日期、吃了什麼、喝水、排尿次數或砂團、糞便、嘔吐、體重、行為，以及給了什麼藥。藥只寫名稱。',
+      '表本身不判斷這些數字代表什麼，也不提供劑量。不舒服時，用立刻就醫頁，不要用這張表決定要不要等。',
+      '沒有 JavaScript 時，下面仍有七列空白可以列印。有 JavaScript 時，可以加列，並選擇存在這台瀏覽器。清除按鈕會刪掉那份本地資料。',
+    ],
   },
   en: {
     disclaimer:
@@ -205,14 +252,13 @@ export const ui: Record<Lang, Copy> = {
     urgentLead:
       'If any of these is happening, contact a veterinarian or emergency clinic now. Do not wait overnight, and do not give human medicines.',
     urgentItems: [
-      'A male cat makes repeated trips to the litter box, cries while trying to urinate, or passes little or no urine. A female cat that suddenly cannot pass any urine is an emergency too.',
-      'Open-mouth breathing, or breathing that is fast or labored while the cat is resting.',
-      'Sudden weakness, dragging, or paralysis of the hind legs.',
-      'A seizure, or a cat that suddenly cannot stand or loses consciousness.',
-      'Almost no food for about 24 hours.',
-      'Possible lily exposure, or contact with permethrin from a dog flea product, acetaminophen, ethylene glycol, or rodenticide.',
-      'Collapse, gums that are white, grey, or blue, or bleeding that will not stop.',
-      'Repeated vomiting together with weakness, a swollen or painful belly, or possible ingestion of string or another foreign body.',
+      'A male cat strains in the litter box and passes little or no urine. Obstruction is almost exclusive to male cats and is life-threatening.',
+      'Open-mouth breathing, or laboured breathing at rest.',
+      'Sudden hind-limb weakness, pain, or cold back legs.',
+      'A first seizure, a seizure that does not stop, or repeated seizures. Collapse, or a cat who is hard to rouse.',
+      'Possible contact with Lilium or Hemerocallis lilies, a permethrin spot-on made for dogs, paracetamol or acetaminophen, a human NSAID, ethylene glycol, or undiluted tea tree oil.',
+      'The cat has stopped eating. Hepatic lipidosis is linked to anorexia. Nutritional support should not wait past 3 days after eating stopped, and days at home count.',
+      'After trauma: hard breathing or bleeding, or an eye that protrudes, a cornea that looks open, or blood in the eye.',
     ],
     urgentMore: 'Read the full emergency list',
     diseaseTitle: 'Diseases',
@@ -241,6 +287,33 @@ export const ui: Record<Lang, Copy> = {
     footerContributing: 'Contributing',
     footerReviewers: 'Reviewers',
     footerAbout: 'About',
+    provenanceTitle: 'How this page was written',
+    provenanceVerified: 'Claims checked',
+    provenanceNoSources: 'This page lists no clinical sources.',
+    provenanceLimitsTitle: 'Passages marked evidence-limited',
+    provenanceNoLimits: 'This page does not mark any passage as evidence-limited.',
+    provenanceTier: 'Tier',
+    logDate: 'Date',
+    logFood: 'Food eaten',
+    logWater: 'Water',
+    logUrine: 'Urine count or clumps',
+    logStool: 'Stool',
+    logVomit: 'Vomiting',
+    logWeight: 'Weight',
+    logBehaviour: 'Behaviour notes',
+    logMeds: 'Medicines given',
+    logStorageNote:
+      'What you type stays in localStorage in this browser. It is not sent to a server. Another computer, another browser, or clearing site data removes it. To keep nothing stored, print the blank sheet.',
+    logAdd: 'Add a day',
+    logPrint: 'Print',
+    logClear: 'Clear data in this browser',
+    logClearConfirm: 'Clear the daily log stored in this browser? This cannot be undone.',
+    logMedHint: 'In the medicine column, write the name only. Do not write a dose. This sheet does not interpret the numbers and does not suggest a dose.',
+    logIntro: [
+      'Bring this sheet to a visit, or keep a copy at home. The columns are date, food eaten, water, urine count or clumps, stool, vomiting, weight, behaviour, and medicines given. For a medicine, write the name only.',
+      'The sheet does not say what the entries mean, and it does not give a dose. If the cat is unwell, use the See a vet now page. Do not use this sheet to decide to wait.',
+      'Without JavaScript, seven blank rows are still there to print. With JavaScript, you can add rows and choose to keep them in this browser. The clear button deletes that local copy.',
+    ],
   },
   'zh-CN': {
     disclaimer:
@@ -270,14 +343,13 @@ export const ui: Record<Lang, Copy> = {
     urgentTitle: '立刻就医',
     urgentLead: '出现下面任一情况，请立刻联系兽医或急诊，不要等到第二天，也不要先给人类药品。',
     urgentItems: [
-      '公猫反复进砂盆、排尿时叫，或几乎没有尿。母猫突然完全排不出尿也同样紧急。',
-      '张口呼吸，或休息时呼吸很快、很费力。',
-      '后肢突然无力、拖行或瘫痪。',
-      '抽搐，或突然站不起来、失去意识。',
-      '大约 24 小时几乎没有进食。',
-      '可能舔到或吃到百合，或接触狗用滴剂里的氯菊酯、对乙酰氨基酚、乙二醇、杀鼠药。',
-      '倒下，牙龈呈白色、灰色或蓝色，或出血止不住。',
-      '反复呕吐，同时精神差、肚子胀或痛，或可能吞了线、橡皮筋等异物。',
+      '公猫在猫砂盆里用力却几乎没有尿。阻塞几乎只发生在公猫，而且会致命。',
+      '张口呼吸，或休息时呼吸费力。',
+      '后肢突然无力、疼痛或冰凉。',
+      '第一次抽搐、抽搐不停，或反复抽搐。倒下或叫不醒。',
+      '可能接触 Lilium 或 Hemerocallis 属百合、狗用氯菊酯滴剂、对乙酰氨基酚、人类的非甾体抗炎药、乙二醇，或未稀释的茶树油。',
+      '停止进食。肝脂质沉积症和不吃有关。营养支持不应晚于停止进食后 3 天，在家没吃的天数要算进去。',
+      '外伤后呼吸费力或出血，或眼睛突出、角膜裂开、眼睛里有血。',
     ],
     urgentMore: '看完整的立刻就医说明',
     diseaseTitle: '疾病',
@@ -304,6 +376,33 @@ export const ui: Record<Lang, Copy> = {
     footerContributing: '如何贡献',
     footerReviewers: '审阅兽医',
     footerAbout: '关于本站',
+    provenanceTitle: '本页怎么写成的',
+    provenanceVerified: '文献核对',
+    provenanceNoSources: '本页没有列临床来源。',
+    provenanceLimitsTitle: '标成证据有限的段落',
+    provenanceNoLimits: '本页没有标成证据有限的段落。',
+    provenanceTier: '证据等级',
+    logDate: '日期',
+    logFood: '吃了什么',
+    logWater: '喝水',
+    logUrine: '排尿次数或团数',
+    logStool: '粪便',
+    logVomit: '呕吐',
+    logWeight: '体重',
+    logBehaviour: '行为备注',
+    logMeds: '给了什么药',
+    logStorageNote:
+      '填写的内容只留在这台浏览器的 localStorage，不会送到服务器。换电脑、换浏览器，或清掉网站数据，记录就会消失。不用存储的话，直接打印空白表即可。',
+    logAdd: '加一天',
+    logPrint: '打印',
+    logClear: '清除这台浏览器里的记录',
+    logClearConfirm: '要清除这台浏览器里的每日记录吗？这一动作不能恢复。',
+    logMedHint: '药物栏只写药名或产品名。不要在这里写剂量。这张表不解释数字，也不建议剂量。',
+    logIntro: [
+      '这张表给就诊时带去，或在家里留一份。栏目是日期、吃了什么、喝水、排尿次数或猫砂团、粪便、呕吐、体重、行为，以及给了什么药。药只写名称。',
+      '表本身不判断这些数字代表什么，也不提供剂量。不舒服时，用立刻就医页，不要用这张表决定要不要等。',
+      '没有 JavaScript 时，下面仍有七行空白可以打印。有 JavaScript 时，可以加行，并选择存在这台浏览器。清除按钮会删掉那份本地数据。',
+    ],
   },
   ja: {
     disclaimer:
@@ -334,14 +433,13 @@ export const ui: Record<Lang, Copy> = {
     urgentLead:
       '次のどれかがあれば、夜を待たずに動物病院か救急に連絡してください。人の薬は与えないでください。',
     urgentItems: [
-      'オス猫がトイレを何度も行き来する、排尿時に鳴く、尿がほとんど出ない。メス猫が急に尿を全く出せなくなった場合も救急です。',
-      '口を開けて呼吸する、または安静時の呼吸が速い、苦しそう。',
-      '後ろ足が急に弱る、引きずる、動かない。',
-      'けいれん、または急に立てない、意識がない。',
-      'およそ 24 時間、ほとんど食べていない。',
-      'ユリをなめた、食べた可能性がある。犬用ノミ薬のペルメトリン、アセトアミノフェン、エチレングリコール、殺鼠剤に触れた可能性がある。',
-      '倒れる、歯ぐきが白い、灰色、または青い。出血が止まらない。',
-      '繰り返し吐き、元気がない、お腹が張る、痛がる。糸や輪ゴムなどを飲み込んだ可能性がある。',
+      'オス猫がトイレでいきんでも尿がほとんど出ない。閉塞はほぼオス猫に限られ、生命にかかわる。',
+      '開口呼吸、または安静時の努力性呼吸。',
+      '後肢が急に弱い、痛い、または冷たい。',
+      '初めてのけいれん、止まらないけいれん、繰り返すけいれん。倒れる、または呼びかけに反応しにくい。',
+      'Lilium または Hemerocallis のユリ、犬用ペルメトリンのスポットオン、パラセタモールやアセトアミノフェン、人用 NSAID、エチレングリコール、希釈していないティーツリー油に触れた可能性がある。',
+      '食べるのを止めた。肝リピドーシスは食欲不振と関連する。栄養支援は、食べるのが止まってから 3 日より遅くせず、家での日数を数える。',
+      '外傷のあと呼吸が苦しい、出血している、眼が前に出ている、角膜が開いている、または眼の中に血がある。',
     ],
     urgentMore: '直ちに受診する状態の一覧',
     diseaseTitle: '病気',
@@ -370,6 +468,33 @@ export const ui: Record<Lang, Copy> = {
     footerContributing: '貢献のしかた',
     footerReviewers: '確認する獣医師',
     footerAbout: 'このサイトについて',
+    provenanceTitle: 'このページの書き方',
+    provenanceVerified: '文献の照合',
+    provenanceNoSources: 'このページに臨床の出典はありません。',
+    provenanceLimitsTitle: '根拠が限られると印を付けた箇所',
+    provenanceNoLimits: 'このページに、根拠が限られると印を付けた箇所はありません。',
+    provenanceTier: '根拠の等級',
+    logDate: '日付',
+    logFood: '食べたもの',
+    logWater: '水',
+    logUrine: '排尿の回数または塊',
+    logStool: '便',
+    logVomit: '嘔吐',
+    logWeight: '体重',
+    logBehaviour: '行動のメモ',
+    logMeds: '与えた薬',
+    logStorageNote:
+      '入力は、このブラウザの localStorage にだけ残ります。サーバには送られません。別のパソコン、別のブラウザ、またはサイトデータの消去で消えます。保存しない場合は、空の表を印刷してください。',
+    logAdd: '1日追加',
+    logPrint: '印刷',
+    logClear: 'このブラウザの記録を消す',
+    logClearConfirm: 'このブラウザに保存した毎日の記録を消しますか？元に戻せません。',
+    logMedHint: '薬の欄には名前だけを書きます。用量は書かないでください。この表は数字を解釈せず、用量も提案しません。',
+    logIntro: [
+      '受診に持っていくか、家に一部残します。欄は、日付、食べたもの、水、排尿の回数または塊、便、嘔吐、体重、行動、与えた薬です。薬は名前だけを書きます。',
+      'この表は、記入が何を意味するかを判断せず、用量も出しません。具合が悪いときは直ちに受診のページを使い、この表で待つかを決めないでください。',
+      'JavaScript がないときも、印刷できる空欄が七行あります。JavaScript があるときは行を足せ、このブラウザに残すこともできます。消去ボタンは、その手元のデータを消します。',
+    ],
   },
 };
 

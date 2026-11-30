@@ -4,7 +4,7 @@ description: 猫伝染性腹膜炎の現れ方、コロナウイルス抗体が�
 en: Feline infectious peritonitis
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -125,6 +125,21 @@ GS-441524 の尿路結石は非常にまれで、主に規制されていない�
 - 「インターネットの表は処方と同じである。」規制されていない製品は中身がばらつき、体重が変わると量を計算し直す必要があります。[^abcd-2026|1. Introduction][^abcd-2026|Table 1]
 - 「一匹が FIP なら、家のすべての猫がかかる。」腸管型コロナウイルスは容易に広がります。FIP は少数に起こり、同居猫の変異ウイルスは通常、遺伝的に異なります。[^aafp-2022|Epidemiology of feline coronavirus infection][^aafp-2022|Pathogenesis of FIP][^aafp-2022|Signalment and history]
 - 「ステロイドが主な治療である。」有効な単独治療ではありません。ABCD が引くプレドニゾロンの報告では、生存期間中央値は日単位でした。[^abcd-2026|3.1. Glucocorticoids]
+
+## 獣医師に確認すること
+
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- 今の判断は、抗体や血液 PCR だけではなしに、どの検査に基づきますか。
+- 使っている抗ウイルス薬はどれですか。獣医師の監督下ですか。
+- 反応を見る再診はいつですか。体重が変わったとき、量は誰が計算し直しますか。
+- 胸水、または眼や神経の徴候があるとき、計画の何が違いますか。
+- ほかの猫には何をしますか。何があれば、再発の可能性として新たに評価しますか。
+
+<!-- nonclaim-end -->
 
 <!-- nonclaim-start -->
 
