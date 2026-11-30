@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { checkDiseasePage, checkGuidePage, claimUnits } from '../src/citations.mjs';
+import { checkDiseasePage, checkGuidePage, claimUnits, evidenceLimitedBlocks } from '../src/citations.mjs';
+import { extraContentErrors } from './check-disease-pages.mjs';
 import { checkDocumentImages } from '../src/media-check.mjs';
 import { withSiteBase } from '../src/site-base.mjs';
 
@@ -214,6 +215,27 @@ test('a relative image path is rejected so the site base can be applied', () => 
     publicRoot: fs.mkdtempSync(path.join(os.tmpdir(), 'handbook-img-')),
   });
   assert.ok(errors.some((error) => error.includes('root-relative')));
+});
+
+test('evidence-limited blocks are extracted without citation markers', () => {
+  const blocks = evidenceLimitedBlocks(`:::evidence-limited
+
+A small series.[^lee-2020|Introduction]
+
+:::`);
+  assert.deepEqual(blocks, ['A small series.']);
+});
+
+test('finished disease pages need the vet-questions marker', () => {
+  const errors = extraContentErrors('diseases/urinary/ckd.md', '## Tests\n');
+  assert.ok(errors.some((error) => error.includes('vet-questions')));
+  assert.deepEqual(extraContentErrors('diseases/urinary/ckd.md', '<!-- vet-questions -->\n'), []);
+});
+
+test('the corrections page must link the merged pull requests and the error template', () => {
+  const errors = extraContentErrors('en/corrections.md', 'See pull request notes.\n');
+  assert.ok(errors.some((error) => error.includes('pull request 1')));
+  assert.ok(errors.some((error) => error.includes('content-error')));
 });
 
 test('list items are separate claims', () => {

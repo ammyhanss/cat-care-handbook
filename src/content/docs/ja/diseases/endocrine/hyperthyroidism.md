@@ -4,7 +4,7 @@ description: 猫の甲状腺機能亢進症の現れ方、T4 は症状と一緒�
 en: Feline hyperthyroidism
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -102,8 +102,15 @@ methimazole と carbimazole は、長期に単独で使え、手術または放�
 
 ## 獣医師に確認すること
 
-- 総 T4 は一回の上昇か、持続した上昇か。同時の典型的な症状があるか。確定には両方が必要です。[^aafp-hyperthyroid-2016|Presenting signs, differential diagnoses and diagnostic confirmation]
-- 治療前の IRIS 病期、血圧、尿蛋白は何か。筋肉が少ないとクレアチニンはより低く見えます。[^aafp-hyperthyroid-2016|Managing hyperthyroid cats with concurrent CKD]
-- この猫には放射性ヨウ素、薬物、手術、ヨウ素制限食のどれが合うか。不安定な心臓、腎臓、または糖尿病の猫は、隔離を要する放射性ヨウ素に適さないことがあります。[^aafp-hyperthyroid-2016|Treatment modalities][^aafp-hyperthyroid-2016|Radioactive iodine]
-- 薬を使うなら、いつ再診して T4 を採り、副作用を見るか。ほとんどの猫は 2 から 3 週以内に T4 が動き、重い副作用の多くは最初の 4 から 6 週です。[^aafp-hyperthyroid-2016|Medical therapy][^aafp-hyperthyroid-2016|Side effects of methimazole]
-- 治療後にクレアチニンが上がったら、サイロキシンを補充するのか、慢性腎臓病としても同時に扱うのか。甲状腺中毒を意図的に維持することは、腎臓を守る方法ではありません。[^aafp-hyperthyroid-2016|Managing the cat that is non-azotemic at initiation of treatment for hyperthyroidism]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- 総 T4 は一度高いだけですか、持続して高いですか。同時に、この病気でよくある様子はありますか。
+- 治療前の腎臓の病期、血圧、尿蛋白は何でしたか。
+- この猫には放射性ヨウ素、薬、手術、ヨウ素を制限した処方食のどれが合いそうですか。理由は何ですか。
+- 薬を使うなら、甲状腺の値と副作用を見る再診はいつですか。
+- 治療後に腎臓の数値が上がったら、甲状腺と腎臓をどう一緒に見ますか。
+
+<!-- nonclaim-end -->

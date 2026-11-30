@@ -156,6 +156,21 @@ function hasProse(text) {
  * Claim units are paragraphs and list items that make a statement.
  * Headings, code, and regions marked nonclaim are not claim units.
  */
+/** Text inside :::evidence-limited blocks, with citation markers removed. */
+export function evidenceLimitedBlocks(markdown) {
+  const blocks = [];
+  const re = /:::evidence-limited\s*([\s\S]*?)\s*:::/g;
+  for (const match of String(markdown ?? '').matchAll(re)) {
+    const text = match[1]
+      .replace(new RegExp(CITE_RE.source, 'g'), '')
+      .replace(/<!--[\s\S]*?-->/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (text) blocks.push(text);
+  }
+  return blocks;
+}
+
 export function claimUnits(markdown) {
   const units = [];
   const blocks = stripSkippedRegions(markdown).split(/\n{2,}/);

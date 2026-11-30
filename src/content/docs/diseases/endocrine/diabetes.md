@@ -4,7 +4,7 @@ description: 貓糖尿病的表現、酮酸中毒和低血糖何時當天就醫�
 en: Feline diabetes mellitus
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -122,8 +122,15 @@ bexagliflozin 的一項田野研究納入 84 隻新診斷的貓。第 56 天可�
 
 ## 可以問獸醫的問題
 
-- 這次的高血糖是壓力、藥物，還是持續的糖尿病。壓力性高血糖一般幾小時內會下來。[^isfm-diabetes-2015|Diagnosis]
-- 有沒有酮體、要不要住院。生病且有酮的貓應住院或轉診。[^aaha-diabetes-2018|Treatment][^isfm-diabetes-2015|Diabetic ketoacidosis]
-- 胰島素是哪一種濃度，家裡的針筒或筆是否匹配。濃度不一致會給錯量。[^isfm-diabetes-2015|Recommendations for insulin preparation and frequency of dosing]
-- 若討論 SGLT2 抑制劑，這隻貓是不是新診斷、食慾好、沒有酮體，腎臟和胰臟有沒有被評估。先前用過胰島素的貓，酮酸中毒在核准系列裡較多。[^cook-sglt2-2024|Patient selection and screening][^cook-sglt2-2024|SGLT2 INHIBITORS AS SOLE THERAPY FOR FELINE DIABETES]
-- 什麼情況算可能緩解，誰來決定減藥或停藥。飼主不要因為幾天尿糖陰性就自行停胰島素。[^isfm-diabetes-2015|Diabetic remission]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+這些問題是給就診時用的。它們不是診斷，也不代替本頁前面的說明。
+
+- 這次高血糖是壓力、藥物，還是持續的糖尿病？
+- 有沒有酮體？需不需要住院？
+- 若用胰島素，濃度和家裡的注射用具是否匹配？誰來決定怎麼調整？
+- 若討論 SGLT2 抑制劑，這隻貓是否符合篩選？酮酸中毒的風險怎麼看？
+- 什麼情況才算可能緩解？誰來決定減藥或停藥？
+
+<!-- nonclaim-end -->

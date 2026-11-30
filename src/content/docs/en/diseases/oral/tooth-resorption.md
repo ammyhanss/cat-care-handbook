@@ -98,8 +98,15 @@ This process progresses. Once the crown is involved, the visual examination can 
 
 ## Questions to ask your vet
 
-- What type and what stage this tooth is on the radiographs, including whether stage 4 is 4a, 4b, or 4c. The type decides whether the root is extracted whole, or whether the crown can be amputated when the conditions are met.[^wsava-dental-2026|Types of resorption based on radiographic appearance in cats][^wsava-dental-2026|Crown amputation][^avdc-nomenclature-2026|Types of Resorption Based on Radiographic Appearance]
-- Whether full-mouth dental radiographs were done. If they were not, a complete examination cannot be performed.[^wsava-dental-2026|Examination and diagnosis][^aaha-dental-2019|page 7]
-- If crown amputation is recommended, whether all three conditions are met, including the absence of caudal stomatitis. If one is missing, it is not an indication for this procedure.[^wsava-dental-2026|Crown amputation]
-- How anesthetic risk is assessed. Old age alone is not a reason to withhold dental anesthesia. Another disease is not an absolute reason either. The plan for each cat is considered individually.[^wsava-dental-2026|Position on "anaesthesia-free dentistry"][^aaha-dental-2019|page 12]
-- How to judge, after the cat is home, whether pain is still present. An absence of pawing at the mouth does not mean that exposed dentin has stopped hurting.[^wsava-dental-2026|Clinical findings]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- What type and stage is this tooth on the radiographs?
+- Were full-mouth dental radiographs taken?
+- If crown amputation is suggested, are all of the conditions for it met?
+- How is the anaesthetic risk being judged, and is age by itself a reason not to proceed?
+- After going home, what should be watched as a sign that the mouth still hurts?
+
+<!-- nonclaim-end -->

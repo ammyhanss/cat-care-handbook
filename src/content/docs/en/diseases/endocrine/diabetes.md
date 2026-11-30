@@ -4,7 +4,7 @@ description: How feline diabetes presents, when ketoacidosis and hypoglycemia ne
 en: Feline diabetes mellitus
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -122,8 +122,15 @@ Cats who are well managed can have a reasonably good prognosis. Median survival 
 
 ## Questions to ask your vet
 
-- Whether this high blood glucose is stress, a drug, or diabetes that is persisting. Stress hyperglycemia generally comes down within a few hours.[^isfm-diabetes-2015|Diagnosis]
-- Whether ketones are present, and whether hospitalization is needed. A cat who is ill and has ketones should be hospitalized or referred.[^aaha-diabetes-2018|Treatment][^isfm-diabetes-2015|Diabetic ketoacidosis]
-- Which concentration the insulin is, and whether the syringe or pen at home matches it. Concentrations that do not match deliver the wrong amount.[^isfm-diabetes-2015|Recommendations for insulin preparation and frequency of dosing]
-- If an SGLT2 inhibitor is being discussed, whether this cat is newly diagnosed, eating well, and free of ketones, and whether the kidneys and the pancreas have been assessed. Cats who had previously used insulin had more ketoacidosis in the approval series.[^cook-sglt2-2024|Patient selection and screening][^cook-sglt2-2024|SGLT2 INHIBITORS AS SOLE THERAPY FOR FELINE DIABETES]
-- What counts as possible remission, and who decides to reduce or stop the drug. The owner does not stop insulin on their own because urine glucose has been negative for a few days.[^isfm-diabetes-2015|Diabetic remission]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- Is this high blood glucose stress, a drug effect, or diabetes that is persisting?
+- Are ketones present, and is hospital care needed?
+- If insulin is used, does the concentration match the syringe or pen at home, and who decides adjustments?
+- If an SGLT2 inhibitor is discussed, does this cat fit the screening, and how is the risk of ketoacidosis being watched?
+- What would count as possible remission, and who decides to reduce or stop insulin?
+
+<!-- nonclaim-end -->

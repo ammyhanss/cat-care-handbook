@@ -56,7 +56,7 @@ Pages under `src/content/docs/guide/` follow the same citation rules as a diseas
 
 Bug fixes, translation corrections, and new sources are welcome. Open an issue for a new disease, a content error, or a source update before a large page, so the scope stays clear.
 
-`npm test` runs the checker fixtures. `npm run check:content` checks frontmatter, citation markers, tiers, and that every default-locale page exists in the other three languages. It also requires every image to have alt text and an entry in `docs/CREDITS.md`. An SVG must be a file in this repository, not a remote URL. In Markdown, use a root-relative path such as `/diagrams/name.svg`. The build prefixes that path with the site base `/cat-care-handbook`. `npm run build` must pass.
+`npm test` runs the checker fixtures. `npm run check:content` checks frontmatter, citation markers, tiers, and that every default-locale page exists in the other three languages. It also checks the emergency page, the known-controversies page, the questions marker on the eight finished disease pages, the daily log, and the corrections page. It also requires every image to have alt text and an entry in `docs/CREDITS.md`. An SVG must be a file in this repository, not a remote URL. In Markdown, use a root-relative path such as `/diagrams/name.svg`. The build prefixes that path with the site base `/cat-care-handbook`. `npm run build` must pass.
 
 ## 貢獻說明（繁體中文）
 

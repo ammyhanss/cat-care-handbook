@@ -4,7 +4,7 @@ description: 猫の糖尿病の現れ方、ケトアシドーシスと低血糖�
 en: Feline diabetes mellitus
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -122,8 +122,15 @@ bexagliflozin の一つのフィールド研究は、新しく診断された 84
 
 ## 獣医師に確認すること
 
-- 今回の高血糖はストレスか、薬か、持続する糖尿病か。ストレス性の高血糖は、一般に数時間で下がります。[^isfm-diabetes-2015|Diagnosis]
-- ケトン体があるか、入院が必要か。病気でケトンのある猫は、入院または紹介すべきです。[^aaha-diabetes-2018|Treatment][^isfm-diabetes-2015|Diabetic ketoacidosis]
-- インスリンはどの濃度か。家のシリンジまたはペンは合っているか。濃度が一致しないと量が間違います。[^isfm-diabetes-2015|Recommendations for insulin preparation and frequency of dosing]
-- SGLT2阻害薬を論じるなら、この猫は新しく診断され、食欲が良く、ケトン体がないか。腎臓と膵臓は評価されたか。以前にインスリンを使った猫は、承認のシリーズでケトアシドーシスがより多いものでした。[^cook-sglt2-2024|Patient selection and screening][^cook-sglt2-2024|SGLT2 INHIBITORS AS SOLE THERAPY FOR FELINE DIABETES]
-- 何をもって寛解の可能性があるとするか。減薬または中止を誰が決めるか。数日、尿糖が陰性だからといって、飼い主が自分でインスリンを止めないことです。[^isfm-diabetes-2015|Diabetic remission]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- 今回の高血糖はストレス、薬の影響、それとも持続する糖尿病ですか。
+- ケトンはありますか。入院が必要ですか。
+- インスリンを使うなら、濃度と家の注射器具は合っていますか。調整は誰が決めますか。
+- SGLT2 阻害薬を話すなら、この猫はスクリーニングに合いますか。ケトアシドーシスのリスクはどう見ますか。
+- 何をもって寛解の可能性があるとし、インスリンを減らすか止めるかは誰が決めますか。
+
+<!-- nonclaim-end -->

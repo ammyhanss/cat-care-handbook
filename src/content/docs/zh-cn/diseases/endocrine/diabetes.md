@@ -4,7 +4,7 @@ description: 猫糖尿病的表现、酮症酸中毒和低血糖何时当天就�
 en: Feline diabetes mellitus
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -122,8 +122,15 @@ bexagliflozin 的一项现场研究纳入 84 只新诊断的猫。第 56 天可�
 
 ## 可以问兽医的问题
 
-- 这次的高血糖是应激、药物，还是持续的糖尿病。应激性高血糖一般几小时内会下来。[^isfm-diabetes-2015|Diagnosis]
-- 有没有酮体、要不要住院。生病且有酮的猫应住院或转诊。[^aaha-diabetes-2018|Treatment][^isfm-diabetes-2015|Diabetic ketoacidosis]
-- 胰岛素是哪一种浓度，家里的注射器或笔是否匹配。浓度不一致会给错量。[^isfm-diabetes-2015|Recommendations for insulin preparation and frequency of dosing]
-- 若讨论 SGLT2 抑制剂，这只猫是不是新诊断、食欲好、没有酮体，肾脏和胰腺有没有被评估。先前用过胰岛素的猫，酮症酸中毒在核准系列里较多。[^cook-sglt2-2024|Patient selection and screening][^cook-sglt2-2024|SGLT2 INHIBITORS AS SOLE THERAPY FOR FELINE DIABETES]
-- 什么情况算可能缓解，谁来决定减药或停药。养猫人不要因为几天尿糖阴性就自行停胰岛素。[^isfm-diabetes-2015|Diabetic remission]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+这些问题是给就诊时用的。它们不是诊断，也不代替本页前面的说明。
+
+- 这次高血糖是应激、药物，还是持续的糖尿病？
+- 有没有酮体？需不需要住院？
+- 如果用胰岛素，浓度和家里的注射用具是否匹配？谁来决定怎么调整？
+- 如果讨论 SGLT2 抑制剂，这只猫是否符合筛选？酮症酸中毒的风险怎么看？
+- 什么情况才算可能缓解？谁来决定减药或停药？
+
+<!-- nonclaim-end -->

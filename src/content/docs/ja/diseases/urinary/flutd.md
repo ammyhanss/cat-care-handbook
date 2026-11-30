@@ -4,7 +4,7 @@ description: 猫の下部尿路症状、特発性膀胱炎、結石、尿道閉�
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: emergency
 sources:
@@ -121,8 +121,15 @@ sources:
 
 ## 獣医師に確認すること
 
-- 今回は閉塞か、結石か、感染か、除外したあとの特発性膀胱炎か。症状だけでは分かれません。[^icatcare-lutd-2025|Presenting signs of lower urinary tract diseases][^icatcare-lutd-2025|Diagnosis]
-- 雄猫で尿が少ないなら、来週の予約ではなく、今すぐ救急か。閉塞は致命的になり得ます。[^icatcare-lutd-2025|Introduction][^icatcare-lutd-2025|Triage]
-- 結石の成分はどう判断したか。ストルバイトは先に溶解するか、シュウ酸カルシウムは摘出が必要か。二つの結石の予防食の方向は逆です。ストルバイトは酸性化し、シュウ酸カルシウムは酸性化を避けます。[^acvim-urolith-2016|Recommendation 1.1 Struvite Uroliths should be Medically Dissolved][^acvim-urolith-2016|Recommendation 3.3 To Minimize Calcium Oxalate Urolith Recurrence, Decrease Urine Concentration, Avoid Urine Acidification, and Avoid Diets with Excessive Protein Content]
-- 家のトイレの数、場所、清掃の頻度のどれを変えるか。勧告は、猫1頭につき一つにさらにもう一つ、少なくとも1日1回すくうことです。[^icatcare-lutd-2025|Litter tray management]
-- 鎮痛はどれを、どう与えると、すでに緊張している猫をさらに脅かすことにならないか。経口投与のストレスは治療に計算に入れます。[^icatcare-lutd-2025|Pharmacological interventions]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- 今回は閉塞、結石、感染、それともそれらを除いたあとの特発性膀胱炎ですか。
+- 尿が少ない場合、今は救急ですか、予約の受診でよいですか。
+- 結石があるなら、成分はどう判断し、先に溶解しますか、取り出しますか。
+- 家のトイレの数、場所、清掃のどれを変えますか。
+- 鎮痛は、緊張している猫をより脅かさないように、どう与えますか。
+
+<!-- nonclaim-end -->

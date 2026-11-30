@@ -98,8 +98,15 @@ X線ですでに吸収が見え、まだ口の中に入っていない、かつ�
 
 ## 獣医師に確認すること
 
-- この歯がX線上でどの型、どの病期か。第 4 期なら 4a、4b、4c のどれか。型は、歯根を全部抜くのか、条件を満たせば歯冠を切断できるのかを決めます。[^wsava-dental-2026|Types of resorption based on radiographic appearance in cats][^wsava-dental-2026|Crown amputation][^avdc-nomenclature-2026|Types of Resorption Based on Radiographic Appearance]
-- 全口の歯科X線を行ったか。行っていなければ、完全な検査は行えません。[^wsava-dental-2026|Examination and diagnosis][^aaha-dental-2019|page 7]
-- 歯冠切断が推奨されるなら、尾側の口内炎がないことを含む三つの条件がすべて満たされているか。一つでも欠ければ、この処置の適応ではありません。[^wsava-dental-2026|Crown amputation]
-- 麻酔のリスクをどう評価するか。高齢であることだけでは、歯科の麻酔を行わない理由にはなりません。別の病気も絶対的な理由ではありません。それぞれの猫の計画は個別に考えます。[^wsava-dental-2026|Position on "anaesthesia-free dentistry"][^aaha-dental-2019|page 12]
-- 帰宅後、まだ痛いかをどう判断するか。口を掻かないことは、露出した象牙質が痛まなくなったことを意味しません。[^wsava-dental-2026|Clinical findings]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- この歯は、X 線でどの型、どの病期ですか。
+- 全口の歯科 X 線は撮りましたか。
+- 歯冠切断を勧めるなら、その条件はすべて揃っていますか。
+- 麻酔のリスクはどう評価しますか。年齢そのものは、しない理由ですか。
+- 帰宅後、口がまだ痛いサインとして何を見ますか。
+
+<!-- nonclaim-end -->

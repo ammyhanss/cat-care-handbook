@@ -137,8 +137,15 @@ sources:
 
 ## 獣医師に確認すること
 
-- 今が第何期か、蛋白尿と血圧がどの亜病期か。病期は、安定し水分が足りているときに繰り返して測ります。採血一回では決まりません。[^iris-stage-2026|1. Staging of Chronic Kidney Disease]
-- クレアチニンと SDMA は一致しているか。筋肉が少ないとき、SDMA は筋肉量で下がりにくいです。2 から 4 週間後の再測定でも食い違うときは、2026 年のガイドラインはより進んだ病期を使います。病期分類文書と治療推奨は、第 3 期の猫を第 4 期へ上げる SDMA の数値が同じではありません（38 µg/dL 超、または 35 µg/dL 超）。[^iris-stage-2026|Discrepancies between creatinine and SDMA][^iris-tx-2026|Stage 3 Feline patients][^icatcare-ckd-2026|How to perform IRIS staging]
-- 血中リンと血中カルシウム、できればイオン化カルシウムが今目標内か、腎臓食はすでに始まっているか、その変更の後にカルシウムが上がったか。[^iris-tx-2026|Stage 2 Feline patients][^icatcare-ckd-2026|Management of hypercalcaemia]
-- 食欲と嘔吐に薬が必要か。嘔吐を止め食欲を増やす薬の公表された試験は 2 から 3 週間です。[^icatcare-ckd-2026|Management of nausea and hyporexia][^iris-tx-2026|Stage 2 Feline patients]
-- 次の受診で何を測り直すか。血圧が安定した後、IRIS は少なくとも 3 か月ごとに再評価します。2026 年のガイドラインは薬の変更から 1 から 2 週間で効果を見、安定した猫はその後 3 から 6 か月ごとに間隔を延ばします。[^iris-tx-2026|Stage 1 Feline patients][^icatcare-ckd-2026|Management of hypertension][^icatcare-ckd-2026|Monitoring the cat with CKD]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- この猫の今の IRIS 病期は何期ですか。クレアチニンと SDMA は同じ病期を指していますか。
+- 蛋白尿と血圧の亜病期は何ですか。
+- 腎臓の食事は始まっていますか。血中のリンとカルシウム、できればイオン化カルシウムは、今どの位置ですか。
+- 食欲不振や嘔吐は対処が必要ですか。次の受診で何を再検査しますか。
+- 今は安定して見えますか、進行して見えますか。それは再検査の間隔を変えますか。
+
+<!-- nonclaim-end -->

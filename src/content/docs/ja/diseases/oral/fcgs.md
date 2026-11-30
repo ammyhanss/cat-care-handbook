@@ -4,7 +4,7 @@ description: 猫の慢性歯肉口内炎の症状、検査、抜歯とその後�
 en: Feline chronic gingivostomatitis
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: soon
 sources:
@@ -127,6 +127,21 @@ sources:
 - 「ステロイド注射がそのまま治療計画になる。」2023年の総説が引くシリーズではグルココルチコイドによる寛解はまれで、長期使用は糖尿病を起こし得ます。著者らは手術なしの免疫抑制を勧めません。[^soltero-2023|Immunosuppressive therapy]
 - 「歯の吸収と同じ病気である。」吸収と歯周炎は同じ猫によくあります。抜歯の計画を変える所見です。この粘膜疾患の定義ではありません。[^lee-2020|Feline Chronic Gingivostomatitis and Periodontitis][^soltero-2023|Surgical management]
 - 「カリシウイルス陽性なら診断が付く。」カリシウイルスはこの病気と関連し、この病気のない猫にも見つかります。接種は因果を証明していません。[^lee-2020|Potential Viral Causes][^soltero-2023|Current knowledge of the etiology of FCGS]
+
+## 獣医師に確認すること
+
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- 炎症は主に口の奥ですか。歯の吸収や歯周病も同時に扱いますか。
+- 提案された手術は、炎症のある前臼歯と臼歯ですか、より広い抜歯ですか。根拠は何ですか。
+- 抜歯のあとでも痛むなら、鎮痛はどう手配しますか。
+- 抗菌薬や糖質コルチコイドは、この病気でどんな役割ですか。抜歯の代わりになりますか。
+- 生活の質をどう判断し、治療の目標をいつ再び話しますか。
+
+<!-- nonclaim-end -->
 
 <!-- nonclaim-start -->
 

@@ -137,8 +137,15 @@ The heavier the proteinuria, the shorter the survival that has been reported, an
 
 ## Questions to ask your vet
 
-- What stage this cat is in now, and which proteinuria and blood-pressure substages apply. Staging uses repeated measurements when the cat is stable and adequately hydrated. It cannot rest on a single blood draw.[^iris-stage-2026|1. Staging of Chronic Kidney Disease]
-- Whether creatinine and SDMA agree. When muscle is low, SDMA is less likely to be pulled down by muscle mass. If they still disagree after a repeat in 2 to 4 weeks, the 2026 guidelines use the more advanced stage. The staging document and the treatment recommendations do not use the same SDMA number for moving a stage-3 cat up to stage 4 (above 38 µg/dL, or above 35 µg/dL).[^iris-stage-2026|Discrepancies between creatinine and SDMA][^iris-tx-2026|Stage 3 Feline patients][^icatcare-ckd-2026|How to perform IRIS staging]
-- Whether blood phosphorus and blood calcium, preferably ionised calcium, are currently on target, whether a renal diet has already been started, and whether calcium rose after that change.[^iris-tx-2026|Stage 2 Feline patients][^icatcare-ckd-2026|Management of hypercalcaemia]
-- Whether appetite and vomiting need a drug. The published trials of drugs that stop vomiting and increase appetite are 2 to 3 weeks long.[^icatcare-ckd-2026|Management of nausea and hyporexia][^iris-tx-2026|Stage 2 Feline patients]
-- Which items are rechecked at the next visit. After blood pressure is stable, IRIS reassesses it at least every three months. The 2026 guidelines recheck the effect 1 to 2 weeks after a change of drug, and then lengthen the interval for a stable cat to every 3 to 6 months.[^iris-tx-2026|Stage 1 Feline patients][^icatcare-ckd-2026|Management of hypertension][^icatcare-ckd-2026|Monitoring the cat with CKD]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- What IRIS stage is this cat in now, and do creatinine and SDMA point to the same stage?
+- What are the proteinuria and blood-pressure substages?
+- Has a renal diet been started, and where are blood phosphorus and blood calcium, preferably ionised calcium?
+- Do appetite or vomiting need treatment, and what will be rechecked at the next visit?
+- Does this cat look stable or progressive, and does that change how often to recheck?
+
+<!-- nonclaim-end -->

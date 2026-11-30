@@ -421,3 +421,148 @@ a.cite {
     display: none;
   }
 }
+
+.urgent-cta {
+  display: inline-block;
+  margin: 0.15rem 0 0.7rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 0.4rem;
+  background: hsl(355, 62%, 38%);
+  color: white;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.urgent a.urgent-cta,
+.urgent-cta:hover,
+.urgent-cta:focus-visible {
+  background: hsl(355, 62%, 30%);
+  color: white;
+}
+
+.page-provenance {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sl-color-hairline-light);
+  color: var(--sl-color-gray-2);
+  font-size: var(--sl-text-sm);
+}
+
+.page-provenance h2,
+.page-provenance h3 {
+  color: var(--sl-color-white);
+  font-size: var(--sl-text-lg);
+}
+
+.page-provenance ul {
+  padding-inline-start: 1.2rem;
+}
+
+.page-provenance li {
+  margin: 0.45rem 0;
+}
+
+.log-storage-note,
+.log-med-hint {
+  color: var(--sl-color-gray-2);
+  font-size: var(--sl-text-sm);
+}
+
+.log-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.8rem 0;
+}
+
+.log-actions button {
+  font: inherit;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.4rem;
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  cursor: pointer;
+}
+
+.log-scroll {
+  overflow-x: auto;
+}
+
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--sl-text-sm);
+}
+
+.log-table th,
+.log-table td {
+  border: 1px solid var(--sl-color-gray-5);
+  padding: 0.3rem;
+  vertical-align: top;
+}
+
+.log-table input {
+  width: 100%;
+  min-width: 6.5rem;
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+}
+
+@media print {
+  header,
+  .sidebar,
+  .right-sidebar,
+  nav.sidebar,
+  .header,
+  starlight-menu-button,
+  .sl-container > header,
+  .pagination-links,
+  .edit-page,
+  .no-print,
+  site-search,
+  .search-trigger {
+    display: none !important;
+  }
+
+  .main-frame,
+  .main-pane,
+  main {
+    display: block !important;
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body,
+  .sl-markdown-content,
+  .page-provenance,
+  .handbook-footer {
+    color: #111 !important;
+    background: white !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: none !important;
+  }
+
+  .log-table th,
+  .log-table td {
+    border-color: #222;
+  }
+
+  .log-table tr,
+  .evidence-limited,
+  .page-provenance li {
+    break-inside: avoid;
+  }
+
+  .urgent-cta {
+    display: none !important;
+  }
+}

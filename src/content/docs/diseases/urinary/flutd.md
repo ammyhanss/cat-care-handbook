@@ -4,7 +4,7 @@ description: 貓下泌尿道症狀、特發性膀胱炎、結石和尿道阻塞�
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: emergency
 sources:
@@ -121,8 +121,15 @@ sources:
 
 ## 可以問獸醫的問題
 
-- 這次是阻塞、結石、感染，還是排除後的特發性膀胱炎。症狀本身分不出來。[^icatcare-lutd-2025|Presenting signs of lower urinary tract diseases][^icatcare-lutd-2025|Diagnosis]
-- 如果是公貓而且尿很少，現在就要不要急診，而不是約下週。阻塞可能致命。[^icatcare-lutd-2025|Introduction][^icatcare-lutd-2025|Triage]
-- 結石的成分是怎麼判斷的，鳥糞石要不要先溶解，還是草酸鈣需要取出。兩種結石的預防飲食方向相反：鳥糞石要酸化，草酸鈣要避免酸化。[^acvim-urolith-2016|Recommendation 1.1 Struvite Uroliths should be Medically Dissolved][^acvim-urolith-2016|Recommendation 3.3 To Minimize Calcium Oxalate Urolith Recurrence, Decrease Urine Concentration, Avoid Urine Acidification, and Avoid Diets with Excessive Protein Content]
-- 家裡的砂盆數量、位置和清潔頻率要改哪一項。建議是每隻貓一個再加一個，每天至少 scoop 一次。[^icatcare-lutd-2025|Litter tray management]
-- 止痛用哪一種、怎麼給，才不會讓已經很緊張的貓更受威脅。口服給藥的壓力要算進治療裡。[^icatcare-lutd-2025|Pharmacological interventions]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+這些問題是給就診時用的。它們不是診斷，也不代替本頁前面的說明。
+
+- 這次是阻塞、結石、感染，還是排除之後的特發性膀胱炎？
+- 若尿很少，現在是急診，還是可以約門診？
+- 若有結石，成分怎麼判斷？要先溶解，還是要取出？
+- 家裡的砂盆數量、位置和清潔，要改哪一項？
+- 止痛打算怎麼給，才不會讓貓更緊張？
+
+<!-- nonclaim-end -->

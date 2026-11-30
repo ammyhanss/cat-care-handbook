@@ -4,7 +4,7 @@ description: How feline hyperthyroidism presents, why T4 is read together with t
 en: Feline hyperthyroidism
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -102,8 +102,15 @@ Earlier studies reported survival of about 2 years after diagnosis. In newer dat
 
 ## Questions to ask your vet
 
-- Whether the total T4 was high once, or is persistently high, and whether typical signs are present at the same time. Confirmation needs both together.[^aafp-hyperthyroid-2016|Presenting signs, differential diagnoses and diagnostic confirmation]
-- What the IRIS stage, blood pressure, and urine protein were before treatment. Low muscle makes creatinine look lower.[^aafp-hyperthyroid-2016|Managing hyperthyroid cats with concurrent CKD]
-- Whether this cat is suited to radioactive iodine, medicine, surgery, or an iodine-restricted diet. A cat with unstable heart disease, kidney disease, or diabetes may not be suited to radioactive iodine, which requires isolation.[^aafp-hyperthyroid-2016|Treatment modalities][^aafp-hyperthyroid-2016|Radioactive iodine]
-- If medicine is used, when to return for a T4 and for a look at adverse effects. In most cats T4 changes within 2 to 3 weeks, and severe adverse effects are mostly in the first 4 to 6 weeks.[^aafp-hyperthyroid-2016|Medical therapy][^aafp-hyperthyroid-2016|Side effects of methimazole]
-- If creatinine rises after treatment, whether thyroxine should be supplemented, or whether the cat should also be managed as having chronic kidney disease. Deliberately maintaining thyrotoxicosis is not a way to protect the kidneys.[^aafp-hyperthyroid-2016|Managing the cat that is non-azotemic at initiation of treatment for hyperthyroidism]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- Was total T4 high once, or is it persistently high, and are the usual signs present at the same time?
+- What were the kidney stage, blood pressure, and urine protein before treatment?
+- Is this cat better suited to radioactive iodine, medicine, surgery, or an iodine-restricted prescription diet, and why?
+- If medicine is used, when is the return visit for the thyroid result and for adverse effects?
+- If kidney values rise after treatment, how will the thyroid and the kidneys be managed together?
+
+<!-- nonclaim-end -->

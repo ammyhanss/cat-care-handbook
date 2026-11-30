@@ -4,7 +4,7 @@ description: 猫下泌尿道症状、特发性膀胱炎、结石和尿道阻塞�
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: emergency
 sources:
@@ -121,8 +121,15 @@ sources:
 
 ## 可以问兽医的问题
 
-- 这次是阻塞、结石、感染，还是排除后的特发性膀胱炎。症状本身分不出来。[^icatcare-lutd-2025|Presenting signs of lower urinary tract diseases][^icatcare-lutd-2025|Diagnosis]
-- 如果是公猫而且尿很少，现在就要不要急诊，而不是约下周。阻塞可能致命。[^icatcare-lutd-2025|Introduction][^icatcare-lutd-2025|Triage]
-- 结石的成分是怎么判断的，鸟粪石要不要先溶解，还是草酸钙需要取出。两种结石的预防饮食方向相反：鸟粪石要酸化，草酸钙要避免酸化。[^acvim-urolith-2016|Recommendation 1.1 Struvite Uroliths should be Medically Dissolved][^acvim-urolith-2016|Recommendation 3.3 To Minimize Calcium Oxalate Urolith Recurrence, Decrease Urine Concentration, Avoid Urine Acidification, and Avoid Diets with Excessive Protein Content]
-- 家里的猫砂盆数量、位置和清洁频率要改哪一项。建议是每只猫一个再加一个，每天至少铲一次。[^icatcare-lutd-2025|Litter tray management]
-- 止痛用哪一种、怎么给，才不会让已经很紧张的猫更受威胁。口服给药的压力要算进治疗里。[^icatcare-lutd-2025|Pharmacological interventions]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+这些问题是给就诊时用的。它们不是诊断，也不代替本页前面的说明。
+
+- 这次是阻塞、结石、感染，还是排除之后的特发性膀胱炎？
+- 如果尿很少，现在是急诊，还是可以约门诊？
+- 如果有结石，成分怎么判断？要先溶解，还是要取出？
+- 家里的猫砂盆数量、位置和清洁，要改哪一项？
+- 止痛打算怎么给，才不会让猫更紧张？
+
+<!-- nonclaim-end -->

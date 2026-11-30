@@ -87,6 +87,10 @@ If a passage does not support the sentence, delete the sentence. Do not replace 
 3. A source has no tier, or has neither a URL nor a DOI.
 4. A claim's only citations are tier 3.
 5. `last_updated` or `last_verified` is missing or not a real date.
+6. The emergency page (`urgent.md`) or the known-controversies page breaks the same citation rules. The emergency page also needs `urgency`.
+7. One of the eight finished disease pages is missing `<!-- vet-questions -->`.
+8. The daily log contains a claim outside a nonclaim region, or does not include the log component.
+9. The corrections page does not link pull requests 1 to 6 and the content-error issue template.
 
 A `draft` may omit markers. If it has markers, they must resolve, and a tier-3-only claim still fails. Every disease page, including a draft, needs valid source objects.
 

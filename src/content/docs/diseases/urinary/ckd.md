@@ -137,8 +137,15 @@ sources:
 
 ## 可以問獸醫的問題
 
-- 這隻貓現在是第幾期，尿蛋白和血壓各在哪一亞期。分期要在穩定、水分足夠時重複測量，不能只用一次抽血。[^iris-stage-2026|1. Staging of Chronic Kidney Disease]
-- 肌酸酐和 SDMA 是否一致。肌肉少的時候，SDMA 比較不會被肌肉量拉低。2 到 4 週後再測仍不一致時，2026 年指南用較高的那一期。分期文件和治療建議，把第 3 期貓往上調到第 4 期所用的 SDMA 數字不一樣（高於 38 µg/dL，或高於 35 µg/dL）。[^iris-stage-2026|Discrepancies between creatinine and SDMA][^iris-tx-2026|Stage 3 Feline patients][^icatcare-ckd-2026|How to perform IRIS staging]
-- 血磷和血鈣，最好是離子鈣，目前在不在目標，腎臟飲食是否已經開始，換了之後血鈣有沒有上升。[^iris-tx-2026|Stage 2 Feline patients][^icatcare-ckd-2026|Management of hypercalcaemia]
-- 食慾和嘔吐要不要用藥。已經發表的止吐和促進食慾試驗是 2 到 3 週。[^icatcare-ckd-2026|Management of nausea and hyporexia][^iris-tx-2026|Stage 2 Feline patients]
-- 下一次回診要重測哪些項目。血壓穩定後，IRIS 至少每三個月再評估。2026 年指南在藥物變動後 1 到 2 週看效果，穩定的貓之後把間隔拉到每 3 到 6 個月。[^iris-tx-2026|Stage 1 Feline patients][^icatcare-ckd-2026|Management of hypertension][^icatcare-ckd-2026|Monitoring the cat with CKD]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+這些問題是給就診時用的。它們不是診斷，也不代替本頁前面的說明。
+
+- 這隻貓現在的 IRIS 分期是第幾期？肌酸酐和 SDMA 指向的是不是同一期？
+- 尿蛋白和血壓的亞分期是什麼？
+- 腎臟飲食開始了沒有？血磷和血鈣，最好是離子鈣，目前在什麼位置？
+- 食慾差或嘔吐，需不需要處理？下一次回診要重測哪些項目？
+- 目前看起來是穩定還是在進展？這會不會改變追蹤的間隔？
+
+<!-- nonclaim-end -->

@@ -4,7 +4,7 @@ description: Signs of feline chronic gingivostomatitis, tests, extraction and la
 en: Feline chronic gingivostomatitis
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-27"
+last_updated: "2026-11-30"
 last_verified: "2026-11-27"
 urgency: soon
 sources:
@@ -127,6 +127,21 @@ No study cited in the 2023 review has tested whether a longer history of signs, 
 - "A steroid injection is a plan by itself." Remission on glucocorticoids was uncommon in the series the 2023 review cites, long-term use can cause diabetes, and the authors advise against immunosuppression without surgery.[^soltero-2023|Immunosuppressive therapy]
 - "This is the same disease as tooth resorption." Resorption and periodontitis are common in the same cats. They are findings that change the extraction plan. They are not the definition of this mucosal disease.[^lee-2020|Feline Chronic Gingivostomatitis and Periodontitis][^soltero-2023|Surgical management]
 - "A positive calicivirus test makes the diagnosis." Calicivirus is associated with the disease and is also found in cats who do not have it. Inoculation has not proved causation.[^lee-2020|Potential Viral Causes][^soltero-2023|Current knowledge of the etiology of FCGS]
+
+## Questions to ask your vet
+
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+These questions are for the visit. They are not a diagnosis, and they do not replace the rest of this page.
+
+- Is the inflammation mainly in the back of the mouth, and is tooth resorption or periodontal disease being treated at the same time?
+- Is the proposed surgery the premolars and molars in the inflamed area, or a wider extraction, and why?
+- If the mouth still hurts after extraction, how will pain relief be arranged?
+- What role do antibiotics or glucocorticoids have here, and can they replace extraction?
+- How will quality of life be judged, and when should the goal of treatment be discussed again?
+
+<!-- nonclaim-end -->
 
 <!-- nonclaim-start -->
 

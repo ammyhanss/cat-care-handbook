@@ -4,7 +4,7 @@ description: 猫ヘルペスウイルスとカリシウイルスによる上部�
 en: Feline upper respiratory infection
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 last_verified: "2026-11-26"
 urgency: soon
 sources:
@@ -111,8 +111,15 @@ sources:
 
 ## 獣医師に確認すること
 
-- 今回は急性のウイルス感染に近いか。すでに10日を超えていて、ポリープ、異物、腫瘍を探す必要があるか。分けるのに使うのは、症状の時間と治療への反応であり、一回の PCR ではありません。[^iscaid-uri-2017|Definitions and Causes][^iscaid-uri-2017|Diagnosis of Chronic Bacterial Upper Respiratory Infection (>10 Days of Duration)]
-- 抗菌薬が必要な条件があるか。発熱、元気の低下、または食べないことに、粘液膿性の分泌物が加わることです。漿液性の分泌物だけのとき、ガイドラインは使うことを推奨しません。[^iscaid-uri-2017|Treatment of Suspected Acute Bacterial Upper Respiratory Infection]
-- 眼はヘルペスウイルスの潰瘍か。抗菌の点眼だけでない、抗ウイルス薬が必要か。[^abcd-fhv-2026|Key points]
-- この猫のコアワクチンは、ヘルペスウイルスとカリシウイルスを含むか。ワクチンはカリシウイルスの感染とウイルス排出を止められないこと。[^abcd-fhv-2026|Key points][^abcd-fcv-2025|General recommendations on vaccine type and vaccination protocol]
-- 多頭の家庭なら、消毒薬はカリシウイルスに有効か。よくある消毒薬の多くは無効です。[^abcd-fcv-2025|Key points]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+これらは受診のときに尋ねる質問です。診断ではなく、このページの前の説明の代わりにもなりません。
+
+- 今回は短い急性感染に見えますか。それとも、ほかの原因を探すほど長引いていますか。
+- 今、抗菌薬を考える理由はありますか。
+- 眼は、抗菌薬の点眼だけでは足りず、抗ウイルスの扱いが必要ですか。
+- この猫のコアワクチンは、どの呼吸器ウイルスを含みますか。ワクチンができないことは何ですか。
+- 猫が複数いるなら、消毒と分離はどう変えますか。
+
+<!-- nonclaim-end -->

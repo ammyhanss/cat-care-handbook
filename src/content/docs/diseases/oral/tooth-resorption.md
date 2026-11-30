@@ -98,8 +98,15 @@ X 光已經看到吸收，但它還沒進入口腔，而且／或它不是帶有
 
 ## 可以問獸醫的問題
 
-- 這顆牙在 X 光上是哪一型、哪一期，第 4 期是 4a、4b 還是 4c。型別決定牙根要整條拔除，還是條件符合時可以截斷牙冠。[^wsava-dental-2026|Types of resorption based on radiographic appearance in cats][^wsava-dental-2026|Crown amputation][^avdc-nomenclature-2026|Types of Resorption Based on Radiographic Appearance]
-- 有沒有做全口牙科 X 光。沒有的話，完整的檢查無法進行。[^wsava-dental-2026|Examination and diagnosis][^aaha-dental-2019|page 7]
-- 如果建議牙冠截斷，三項條件是否都符合，包括沒有尾側口腔炎。少一項就不是這個處置的適應。[^wsava-dental-2026|Crown amputation]
-- 麻醉風險怎麼評估。單獨的高齡不是不做牙科麻醉的理由。另一種疾病也不是絕對的理由。每一隻貓的計畫要個別考慮。[^wsava-dental-2026|Position on "anaesthesia-free dentistry"][^aaha-dental-2019|page 12]
-- 回家之後要怎麼判斷還痛不痛。沒有抓嘴，不代表露出的牙本質已經不痛。[^wsava-dental-2026|Clinical findings]
+<!-- vet-questions -->
+<!-- nonclaim-start -->
+
+這些問題是給就診時用的。它們不是診斷，也不代替本頁前面的說明。
+
+- 這顆牙在 X 光上是哪一型、哪一期？
+- 有沒有做全口牙科 X 光？
+- 若建議截斷牙冠，需要的條件是否都符合？
+- 麻醉風險怎麼評估？年齡本身是不是不做的理由？
+- 回家後怎麼觀察還痛不痛？
+
+<!-- nonclaim-end -->
