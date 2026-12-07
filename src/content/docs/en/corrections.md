@@ -16,7 +16,7 @@ last_verified: "2026-12-07"
 - [Pull request 4](https://github.com/ammyhanss/cat-care-handbook/pull/4) added the first-time cat owner guide, using the same citation rules as a disease page.
 - [Pull request 5](https://github.com/ammyhanss/cat-care-handbook/pull/5) added schematic SVGs drawn for this repository. They are not traces of guideline or journal figures.
 - [Pull request 6](https://github.com/ammyhanss/cat-care-handbook/pull/6) rechecked chronic kidney disease and tooth resorption, in all four languages, against the 2026 guidelines. The 2016 ISFM chronic kidney disease guideline is no longer cited. Status stayed literature-checked.
-- This change rechecked feline diabetes mellitus, in all four languages, against the 2026 AAHA Diabetes Management Guidelines for Cats (J Am Anim Hosp Assoc 2026;62:65–93). The 2018 AAHA dog-and-cat diabetes guideline is no longer cited on that page. Status stayed literature-checked. No doses.
+- [Pull request 8](https://github.com/ammyhanss/cat-care-handbook/pull/8) rechecked feline diabetes mellitus, in all four languages, against the 2026 AAHA Diabetes Management Guidelines for Cats (J Am Anim Hosp Assoc 2026;62:65–93). The 2018 AAHA dog-and-cat diabetes guideline is no longer cited on that page. Status stayed literature-checked. No doses.
 
 ## How to report an error
 

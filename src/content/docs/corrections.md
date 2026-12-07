@@ -16,7 +16,7 @@ last_verified: "2026-12-07"
 - [第 4 號拉取請求](https://github.com/ammyhanss/cat-care-handbook/pull/4) 加上新手養貓指引，使用和疾病頁相同的引用規則。
 - [第 5 號拉取請求](https://github.com/ammyhanss/cat-care-handbook/pull/5) 加上本儲存庫自己繪製的示意 SVG。圖不是指南或期刊圖的描摹。
 - [第 6 號拉取請求](https://github.com/ammyhanss/cat-care-handbook/pull/6) 依 2026 年的慢性腎病與牙科指南，重查慢性腎病和牙吸收四種語言的頁。2016 年的 ISFM 慢性腎病指南不再被引用。狀態仍是已查文獻。
-- 這次變更依 2026 年 AAHA 貓糖尿病管理指南（J Am Anim Hosp Assoc 2026;62:65–93），重查四種語言的糖尿病頁。2018 年狗與貓合併的糖尿病指南不再被這頁引用。狀態仍是已查文獻。不含劑量。
+- [第 8 號拉取請求](https://github.com/ammyhanss/cat-care-handbook/pull/8) 依 2026 年 AAHA 貓糖尿病管理指南（J Am Anim Hosp Assoc 2026;62:65–93），重查四種語言的糖尿病頁。2018 年狗與貓合併的糖尿病指南不再被這頁引用。狀態仍是已查文獻。不含劑量。
 
 ## 怎麼回報錯誤
 
