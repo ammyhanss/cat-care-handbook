@@ -2,8 +2,8 @@
 title: 更正与变更
 description: 已合并的变更摘要，以及如何报告错误。本页不是诊疗说明。
 en: Corrections and changes
-last_updated: "2026-11-30"
-last_verified: "2026-11-30"
+last_updated: "2026-12-07"
+last_verified: "2026-12-07"
 ---
 
 <!-- nonclaim --> 本页记录网站怎么改过，以及读者怎么指出错误。它不新增疾病上的医学陈述。
@@ -16,6 +16,7 @@ last_verified: "2026-11-30"
 - [第 4 号拉取请求](https://github.com/ammyhanss/cat-care-handbook/pull/4) 加上新手养猫指南，使用和疾病页相同的引用规则。
 - [第 5 号拉取请求](https://github.com/ammyhanss/cat-care-handbook/pull/5) 加上本储存库自己绘制的示意 SVG。图不是指南或期刊图的描摹。
 - [第 6 号拉取请求](https://github.com/ammyhanss/cat-care-handbook/pull/6) 依 2026 年的慢性肾病与牙科指南，复查慢性肾病和牙吸收四种语言的页。2016 年的 ISFM 慢性肾病指南不再被引用。状态仍是已查文献。
+- 这次变更按 2026 年 AAHA 猫糖尿病管理指南（J Am Anim Hosp Assoc 2026;62:65–93），复查四种语言的糖尿病页。2018 年狗与猫合并的糖尿病指南不再被这页引用。状态仍是已查文献。不含剂量。
 
 ## 怎么报告错误
 
