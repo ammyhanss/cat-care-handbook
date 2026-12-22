@@ -2,8 +2,8 @@
 title: 訂正と変更
 description: マージ済みの変更の要約と、誤りを報告する方法。このページは診療の説明ではありません。
 en: Corrections and changes
-last_updated: "2026-11-30"
-last_verified: "2026-11-30"
+last_updated: "2026-12-07"
+last_verified: "2026-12-07"
 ---
 
 <!-- nonclaim --> このページは、サイトがどう変わったかと、読者が誤りを指摘する方法を記録します。病気についての新しい医学的記述は加えません。
@@ -16,6 +16,7 @@ last_verified: "2026-11-30"
 - [プルリクエスト 4](https://github.com/ammyhanss/cat-care-handbook/pull/4) は、はじめて猫を飼う人への案内を加え、疾病ページと同じ引用規則を使いました。
 - [プルリクエスト 5](https://github.com/ammyhanss/cat-care-handbook/pull/5) は、このリポジトリで描いた模式 SVG を加えました。指針や雑誌の図のトレースではありません。
 - [プルリクエスト 6](https://github.com/ammyhanss/cat-care-handbook/pull/6) は、2026 年の慢性腎臓病と歯科の指針に対して、慢性腎臓病と歯の吸収を四言語で見直しました。2016 年の ISFM 慢性腎臓病指針は、もう引用していません。状態は文献確認済みのままです。
+- [プルリクエスト 8](https://github.com/ammyhanss/cat-care-handbook/pull/8) は、2026 年の AAHA 猫糖尿病管理ガイドライン（J Am Anim Hosp Assoc 2026;62:65–93）に対して、糖尿病のページを四言語で見直しました。2018 年の犬と猫をまとめた糖尿病ガイドラインは、このページではもう引用していません。状態は文献確認済みのままです。用量はありません。
 
 ## 誤りを報告する方法
 
