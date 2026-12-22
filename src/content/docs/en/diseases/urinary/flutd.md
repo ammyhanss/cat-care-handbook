@@ -4,8 +4,8 @@ description: Lower urinary tract signs in cats, idiopathic cystitis, stones, and
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-30"
-last_verified: "2026-11-27"
+last_updated: "2026-12-22"
+last_verified: "2026-12-22"
 urgency: emergency
 sources:
   - id: icatcare-lutd-2025
@@ -22,6 +22,68 @@ sources:
     doi: 10.1111/jvim.14559
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5032870/
     tier: 1
+  - id: bernard-1978
+    title: Feline urological syndrome. A study of seasonal incidence, frequency of repeat visits and comparison of treatments
+    authors: Bernard MA
+    year: 1978
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1789449/
+    tier: 2
+  - id: willeberg-1976
+    title: Feline urological syndrome. Associations with some time, space, and individual patient factors
+    authors: Willeberg P, Priester WA
+    year: 1976
+    doi: 10.2460/ajvr.1976.37.08.975
+    url: https://pubmed.ncbi.nlm.nih.gov/949125/
+    tier: 2
+  - id: lekcharoensuk-2001
+    title: Epidemiologic study of risk factors for lower urinary tract diseases in cats
+    authors: Lekcharoensuk C, Osborne CA, Lulich JP
+    year: 2001
+    doi: 10.2460/javma.2001.218.1429
+    url: https://pubmed.ncbi.nlm.nih.gov/11345305/
+    tier: 2
+  - id: jones-1997
+    title: Elucidating the risk factors of feline lower urinary tract disease
+    authors: Jones BR, Sanson RL, Morris RS
+    year: 1997
+    doi: 10.1080/00480169.1997.36003
+    url: https://pubmed.ncbi.nlm.nih.gov/16031963/
+    tier: 2
+  - id: segev-2011
+    title: Urethral obstruction in cats. Predisposing factors, clinical, clinicopathological characteristics and prognosis
+    authors: Segev G, Livne H, Ranen E, Lavy E
+    year: 2011
+    doi: 10.1016/j.jfms.2010.10.006
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10822313/
+    tier: 2
+  - id: eggertsdottir-2007
+    title: Bacteriuria in cats with feline lower urinary tract disease. A clinical study of 134 cases in Norway
+    authors: Eggertsdóttir AV, Lund HS, Krontveit R, Sørum H
+    year: 2007
+    doi: 10.1016/j.jfms.2007.06.003
+    url: https://pubmed.ncbi.nlm.nih.gov/17693110/
+    tier: 2
+  - id: hribova-2019
+    title: Causes of lower urinary tract disease in Czech cat population
+    authors: Hřibová B, Ceplecha V, Řeháková K, Proks P, Gabriel V, Kohoutová L, Crha M
+    year: 2019
+    doi: 10.2754/avb201988040433
+    url: https://actavet.vfu.cz/media/pdf/actavet_2019088040433.pdf
+    tier: 2
+  - id: defauw-2011
+    title: Risk factors and clinical presentation of cats with feline idiopathic cystitis
+    authors: Defauw PA, Van de Maele I, Duchateau L, Polis IE, Saunders JH, Daminet S
+    year: 2011
+    doi: 10.1016/j.jfms.2011.08.001
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10832981/
+    tier: 2
+  - id: sumner-2017
+    title: Urethral obstruction in male cats in some Northern United States shows regional seasonality
+    authors: Sumner JP, Rishniw M
+    year: 2017
+    doi: 10.1016/j.tvjl.2016.12.019
+    url: https://pubmed.ncbi.nlm.nih.gov/28190500/
+    tier: 2
 ---
 
 ## In one sentence
@@ -85,6 +147,42 @@ Calcium oxalate stones are not managed with the dissolution diet used for struvi
 ## Care at home
 
 The purpose of environmental modification is to reduce the chances that the cat feels threatened, and to give the cat a sense of control over resources. Other lower urinary tract diseases also benefit when water is easier to drink and the cat is more willing to urinate often.[^icatcare-lutd-2025|Environmental and behavioural considerations for management of lower urinary tract diseases] The litter box needs to be large enough, and easy to enter and leave. The number is the number of cats plus one. They are placed in quiet spots where the cat mainly spends time, at least one on every floor, away from food and water. Most cats prefer a fine, clumping litter. Scoop at least once a day, and preferably twice; empty the whole box every 1 to 2 weeks, wash it with a mild detergent, and rinse it with hot water. When in pain, a cat may link the pain with the litter box. Waiting until the signs have passed and the pain is managed, and then offering a new box and a different litter, is better than forcing a change during the episode.[^icatcare-lutd-2025|Litter tray management]
+
+### Weather, season, and winter
+
+The 2025 consensus lists risk factors for idiopathic cystitis. The list includes an indoor environment and household instability, among other factors. It does not list season, winter, or cold weather.[^icatcare-lutd-2025|Risk factors] Environmental threats can produce signs of idiopathic cystitis through the central threat-response system.[^icatcare-lutd-2025|Feline idiopathic cystitis] Household instability is one of the listed risk factors.[^icatcare-lutd-2025|Risk factors]
+
+Encouraging water intake and regular voiding is likely to benefit cats with urolithiasis, urinary tract infection, and various causes of urethral obstruction.[^icatcare-lutd-2025|Environmental and behavioural considerations for management of lower urinary tract diseases] Water can be offered in several places, and a fountain can be used. Bowls should be cleaned regularly. A wet diet can be fed if appropriate. A little water can be added to wet food if that does not stop the cat eating.[^icatcare-lutd-2025|Box 12] Increasing water intake is likely to benefit cats with all forms of lower urinary tract disease.[^icatcare-lutd-2025|Food and water bowls]
+
+Cats with outdoor access can benefit from an indoor litter tray to use as needed, for example in inclement weather.[^icatcare-lutd-2025|Litter tray management] Inadequate litter-tray provision can lead to less frequent urination, with the cat retaining urine longer than desirable.[^icatcare-lutd-2025|Litter tray management]
+
+:::evidence-limited
+
+Feeding a wet diet and increasing water intake may help prevent recurrence of idiopathic cystitis, but the studies are not conclusive.[^icatcare-lutd-2025|Nutritional modifications]
+
+:::
+
+:::evidence-limited
+
+Seasonal and weather associations are observational, and the results are mixed. In a 1967 to 1972 Ottawa practice series of 624 cats, diagnosed under the older umbrella term feline urological syndrome, cases were more frequent in winter months, with the highest incidence from January to April. The author related that fluctuation to cold weather, and wrote that the role of cold was unknown. Suggested possibilities included chilling, urine retention, and altered food and fluid intake. Those suggestions were not tested in that study.[^bernard-1978|Seasonal Incidence][^bernard-1978|Discussion]
+
+A 1964 to 1973 North American teaching-hospital series of 4,111 cats, using the same older term, showed a peak in March and a decrease in July to August.[^willeberg-1976|Abstract] A later teaching-hospital series of 22,908 cats with lower urinary tract disease found only weak month associations: diagnosis was most common in March (odds ratio 1.10) and least common in August (odds ratio 0.76). The authors wrote that a weak spring association was unlikely to be biologically important.[^lekcharoensuk-2001|Results]
+
+In New Zealand, lower urinary tract disease was positively associated with a high number of rainfall days in the month before signs appeared.[^jones-1997|Abstract] A 2011 Israeli case-control study of 82 cats with urethral obstruction found no statistically significant difference in presentations by season, or between cold and warm weeks or months, or rainy and dry months. The authors wrote that Israel's winter may not have been cold enough to show an effect.[^segev-2011|Season and weather][^segev-2011|Discussion]
+
+In a Norwegian first-opinion series of 134 cats, 34% of onsets were in winter. The authors wrote that winter occurrence was greater than summer, but the difference was not significant.[^eggertsdottir-2007|Background of the cats][^eggertsdottir-2007|Discussion] In a Czech referral series, cats presented more often in winter (30%) and summer (30%) than in autumn (21%) or spring (19%).[^hribova-2019|Discussion] In a Belgian series of 64 cats with idiopathic cystitis, 23% had at least one episode in winter and spring, and 31% in summer and autumn.[^defauw-2011|Clinical presentations of FIC]
+
+A 2017 review of 2,443 male cats with urethral obstruction in eight northern United States practices found more presentations in April and May. The spring peak was present in the North-East and not on the North-West coast.[^sumner-2017|Abstract]
+
+These reports do not establish that cold weather or winter causes idiopathic cystitis or urethral obstruction.[^bernard-1978|Discussion][^lekcharoensuk-2001|Results][^segev-2011|Season and weather][^defauw-2011|Clinical presentations of FIC][^hribova-2019|Discussion][^sumner-2017|Abstract]
+
+:::
+
+:::evidence-limited
+
+It has been hypothesised that cold weather is associated with decreased activity and urine retention, particularly in cats that urinate outdoors, and that cold weather might itself be a stressor for idiopathic cystitis. That hypothesis was not confirmed in the Israeli obstruction study.[^segev-2011|Discussion] In the Belgian idiopathic-cystitis series, affected cats had a lower water intake than controls. That was a case-control association, not a winter trial.[^defauw-2011|Comparison between the FIC group and the control group]
+
+:::
 
 After stones are removed or bypassed, the conditions that formed them are still present, so prevention is needed. Sterile struvite is the most common form in cats. Prevention is a therapeutic maintenance food that is low in magnesium, low in phosphorus, and acidifies the urine. The acidification target in this consensus is a urine pH below 6.5.[^acvim-urolith-2016|Urolith Prevention][^acvim-urolith-2016|Recommendation 3.1 Prevent Sterile Struvite Uroliths by Feeding Therapeutic Maintenance Foods with Low Magnesium and Phosphorus that Acidify Urine] For infection-induced struvite, the first priority is to clear the infection, not to rely on food alone. Urine sediment and pH cannot take the place of bacterial culture.[^acvim-urolith-2016|Recommendation 3.2 Primary Prevention of Infection-Induced Struvite Uroliths is Persistent Elimination of Urinary Tract Infection]
 
