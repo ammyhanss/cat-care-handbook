@@ -4,8 +4,8 @@ description: 猫の下部尿路症状、特発性膀胱炎、結石、尿道閉�
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-30"
-last_verified: "2026-11-27"
+last_updated: "2026-12-22"
+last_verified: "2026-12-22"
 urgency: emergency
 sources:
   - id: icatcare-lutd-2025
@@ -22,6 +22,68 @@ sources:
     doi: 10.1111/jvim.14559
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5032870/
     tier: 1
+  - id: bernard-1978
+    title: Feline urological syndrome. A study of seasonal incidence, frequency of repeat visits and comparison of treatments
+    authors: Bernard MA
+    year: 1978
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1789449/
+    tier: 2
+  - id: willeberg-1976
+    title: Feline urological syndrome. Associations with some time, space, and individual patient factors
+    authors: Willeberg P, Priester WA
+    year: 1976
+    doi: 10.2460/ajvr.1976.37.08.975
+    url: https://pubmed.ncbi.nlm.nih.gov/949125/
+    tier: 2
+  - id: lekcharoensuk-2001
+    title: Epidemiologic study of risk factors for lower urinary tract diseases in cats
+    authors: Lekcharoensuk C, Osborne CA, Lulich JP
+    year: 2001
+    doi: 10.2460/javma.2001.218.1429
+    url: https://pubmed.ncbi.nlm.nih.gov/11345305/
+    tier: 2
+  - id: jones-1997
+    title: Elucidating the risk factors of feline lower urinary tract disease
+    authors: Jones BR, Sanson RL, Morris RS
+    year: 1997
+    doi: 10.1080/00480169.1997.36003
+    url: https://pubmed.ncbi.nlm.nih.gov/16031963/
+    tier: 2
+  - id: segev-2011
+    title: Urethral obstruction in cats. Predisposing factors, clinical, clinicopathological characteristics and prognosis
+    authors: Segev G, Livne H, Ranen E, Lavy E
+    year: 2011
+    doi: 10.1016/j.jfms.2010.10.006
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10822313/
+    tier: 2
+  - id: eggertsdottir-2007
+    title: Bacteriuria in cats with feline lower urinary tract disease. A clinical study of 134 cases in Norway
+    authors: Eggertsdóttir AV, Lund HS, Krontveit R, Sørum H
+    year: 2007
+    doi: 10.1016/j.jfms.2007.06.003
+    url: https://pubmed.ncbi.nlm.nih.gov/17693110/
+    tier: 2
+  - id: hribova-2019
+    title: Causes of lower urinary tract disease in Czech cat population
+    authors: Hřibová B, Ceplecha V, Řeháková K, Proks P, Gabriel V, Kohoutová L, Crha M
+    year: 2019
+    doi: 10.2754/avb201988040433
+    url: https://actavet.vfu.cz/media/pdf/actavet_2019088040433.pdf
+    tier: 2
+  - id: defauw-2011
+    title: Risk factors and clinical presentation of cats with feline idiopathic cystitis
+    authors: Defauw PA, Van de Maele I, Duchateau L, Polis IE, Saunders JH, Daminet S
+    year: 2011
+    doi: 10.1016/j.jfms.2011.08.001
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10832981/
+    tier: 2
+  - id: sumner-2017
+    title: Urethral obstruction in male cats in some Northern United States shows regional seasonality
+    authors: Sumner JP, Rishniw M
+    year: 2017
+    doi: 10.1016/j.tvjl.2016.12.019
+    url: https://pubmed.ncbi.nlm.nih.gov/28190500/
+    tier: 2
 ---
 
 ## 一文で
@@ -85,6 +147,42 @@ sources:
 ## 家での介護
 
 環境調整の目的は、猫が脅威を感じる機会を減らし、資源を自分で扱える感覚を持たせることです。他の下部尿路疾患も、水を飲みやすく、こまめに排尿しやすくなることで利益を受けます。[^icatcare-lutd-2025|Environmental and behavioural considerations for management of lower urinary tract diseases] トイレは十分大きく、出入りしやすくします。数は猫の頭数に1を足します。静かで、猫が主に活動する場所に置き、各階に少なくとも一つ、食物と水から離します。多くの猫は、細かく、固まる砂を好みます。少なくとも1日1回、できれば2回、砂をすくいます。1 から 2 週ごとにトイレ全体を空にし、穏やかな洗剤で洗ったあと、湯ですすぎます。痛いとき、猫は痛みとトイレを結び付けることがあります。症状が過ぎ、痛みを扱ってから、新しいトイレと別の砂を出す方が、発作の最中に無理に替えるよりよいです。[^icatcare-lutd-2025|Litter tray management]
+
+### 天候、季節、冬
+
+2025 年のコンセンサスが挙げる特発性膀胱炎の危険因子には、屋内環境や家庭の不安定さなどがあり、季節、冬、寒冷な天候は含まれていません。[^icatcare-lutd-2025|Risk factors] 環境の脅威は、中枢の脅威反応系を通じて、特発性膀胱炎の症状を引き出し得ます。[^icatcare-lutd-2025|Feline idiopathic cystitis] 家庭の不安定さは、挙げられた危険因子の一つです。[^icatcare-lutd-2025|Risk factors]
+
+飲水と定期的な排尿を促すことは、結石、尿路感染、さまざまな原因の尿道閉塞のある猫に利益をもたらしやすいです。[^icatcare-lutd-2025|Environmental and behavioural considerations for management of lower urinary tract diseases] 水は複数の場所に置け、給水器も使えます。器は定期的に洗います。適切ならウェットフードを与えられます。食べなくならない範囲で、ウェットフードに少量の水を加えられます。[^icatcare-lutd-2025|Box 12] 飲水量を増やすことは、あらゆる下部尿路疾患の猫に利益をもたらしやすいです。[^icatcare-lutd-2025|Food and water bowls]
+
+屋外に出られる猫には、必要なとき、たとえば悪天候のときに使える屋内のトイレも役立ちます。[^icatcare-lutd-2025|Litter tray management] トイレが足りないと、排尿の回数が減り、望ましいより長く尿をためることがあります。[^icatcare-lutd-2025|Litter tray management]
+
+:::evidence-limited
+
+ウェットフードを与え、飲水を増やすことは、特発性膀胱炎の再発予防に役立つ可能性がありますが、研究は決定的ではありません。[^icatcare-lutd-2025|Nutritional modifications]
+
+:::
+
+:::evidence-limited
+
+季節や天候との関連は観察によるもので、結果は一致していません。1967 から 1972 年のオタワの一診療所で、当時の古い総称「猫泌尿器症候群」と診断された 624 頭では、冬の症例が多く、1 月から 4 月が最も多いです。著者はこの変動を寒冷な天候と結びつけ、寒冷の役割は不明だと書いています。挙げられた可能性には、冷え、尿の停滞、食物と水分摂取の変化があります。それらの説明は、その研究では検証されていません。[^bernard-1978|Seasonal Incidence][^bernard-1978|Discussion]
+
+1964 から 1973 年の北米の教育病院で、同じ古い用語を用いた 4,111 頭では、3 月に峰があり、7 から 8 月に減りました。[^willeberg-1976|Abstract] その後の、下部尿路疾患の猫 22,908 頭の教育病院資料では、月との関連は弱いものだけでした。診断は 3 月が最も多く（オッズ比 1.10）、8 月が最も少ない（オッズ比 0.76）。著者は、春の弱い関連は生物学的に重要とは考えにくいと書いています。[^lekcharoensuk-2001|Results]
+
+ニュージーランドの研究では、下部尿路疾患は、症状が出る前の月の降雨日数が多いことと正の関連がありました。[^jones-1997|Abstract] 2011 年のイスラエルの、尿道閉塞の猫 82 頭の症例対照研究では、季節、寒い週と暖かい週、寒い月と暖かい月、雨の月と乾いた月のあいだで、受診数に統計的に有意な差はありませんでした。著者は、イスラエルの冬は効果を示すほど寒くなかった可能性があると書いています。[^segev-2011|Season and weather][^segev-2011|Discussion]
+
+ノルウェーの一次診療の 134 頭では、発症の 34% が冬でした。著者は冬が夏より多いが、差は有意ではないと書いています。[^eggertsdottir-2007|Background of the cats][^eggertsdottir-2007|Discussion] チェコの紹介症例では、冬（30%）と夏（30%）が、秋（21%）と春（19%）より多いです。[^hribova-2019|Discussion] ベルギーの特発性膀胱炎の猫 64 頭では、23% が冬と春に少なくとも一度発作があり、31% が夏と秋でした。[^defauw-2011|Clinical presentations of FIC]
+
+2017 年の、米国北部の八つの診療所における尿道閉塞の雄猫 2,443 頭では、4 月と 5 月の受診が多いです。春の峰は北東部にあり、北西海岸にはありませんでした。[^sumner-2017|Abstract]
+
+これらの報告は、寒冷な天候や冬が特発性膀胱炎や尿道閉塞を起こすことを証明しません。[^bernard-1978|Discussion][^lekcharoensuk-2001|Results][^segev-2011|Season and weather][^defauw-2011|Clinical presentations of FIC][^hribova-2019|Discussion][^sumner-2017|Abstract]
+
+:::
+
+:::evidence-limited
+
+寒冷な天候は活動の低下と尿の停滞に関係し、とくに屋外で排尿する猫でそうであり、寒冷そのものが特発性膀胱炎のストレス要因になり得る、という仮説があります。イスラエルの閉塞研究は、この仮説を確認していません。[^segev-2011|Discussion] ベルギーの特発性膀胱炎の資料では、罹患猫の飲水量は対照猫より低いです。これは症例対照の関連であり、冬の試験ではありません。[^defauw-2011|Comparison between the FIC group and the control group]
+
+:::
 
 結石を取り除いたあと、またはバイパスしたあとも、結石ができる条件は残っているため、予防が必要です。無菌のストルバイトは猫で最も多く、予防は、低マグネシウム、低リンで、尿を酸性化する治療用の維持食です。このコンセンサスでの酸性化の目標は、尿 pH 6.5 未満です。[^acvim-urolith-2016|Urolith Prevention][^acvim-urolith-2016|Recommendation 3.1 Prevent Sterile Struvite Uroliths by Feeding Therapeutic Maintenance Foods with Low Magnesium and Phosphorus that Acidify Urine] 感染によるストルバイトでは、第一は感染を除くことであり、食物だけに頼ることではありません。尿沈渣と pH は細菌培養の代わりになりません。[^acvim-urolith-2016|Recommendation 3.2 Primary Prevention of Infection-Induced Struvite Uroliths is Persistent Elimination of Urinary Tract Infection]
 

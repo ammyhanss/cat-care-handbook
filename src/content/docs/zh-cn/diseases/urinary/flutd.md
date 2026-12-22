@@ -4,8 +4,8 @@ description: 猫下泌尿道症状、特发性膀胱炎、结石和尿道阻塞�
 en: Feline lower urinary tract disease and urethral obstruction
 status: literature-checked
 reviewed_by: ""
-last_updated: "2026-11-30"
-last_verified: "2026-11-27"
+last_updated: "2026-12-22"
+last_verified: "2026-12-22"
 urgency: emergency
 sources:
   - id: icatcare-lutd-2025
@@ -22,6 +22,68 @@ sources:
     doi: 10.1111/jvim.14559
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5032870/
     tier: 1
+  - id: bernard-1978
+    title: Feline urological syndrome. A study of seasonal incidence, frequency of repeat visits and comparison of treatments
+    authors: Bernard MA
+    year: 1978
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1789449/
+    tier: 2
+  - id: willeberg-1976
+    title: Feline urological syndrome. Associations with some time, space, and individual patient factors
+    authors: Willeberg P, Priester WA
+    year: 1976
+    doi: 10.2460/ajvr.1976.37.08.975
+    url: https://pubmed.ncbi.nlm.nih.gov/949125/
+    tier: 2
+  - id: lekcharoensuk-2001
+    title: Epidemiologic study of risk factors for lower urinary tract diseases in cats
+    authors: Lekcharoensuk C, Osborne CA, Lulich JP
+    year: 2001
+    doi: 10.2460/javma.2001.218.1429
+    url: https://pubmed.ncbi.nlm.nih.gov/11345305/
+    tier: 2
+  - id: jones-1997
+    title: Elucidating the risk factors of feline lower urinary tract disease
+    authors: Jones BR, Sanson RL, Morris RS
+    year: 1997
+    doi: 10.1080/00480169.1997.36003
+    url: https://pubmed.ncbi.nlm.nih.gov/16031963/
+    tier: 2
+  - id: segev-2011
+    title: Urethral obstruction in cats. Predisposing factors, clinical, clinicopathological characteristics and prognosis
+    authors: Segev G, Livne H, Ranen E, Lavy E
+    year: 2011
+    doi: 10.1016/j.jfms.2010.10.006
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10822313/
+    tier: 2
+  - id: eggertsdottir-2007
+    title: Bacteriuria in cats with feline lower urinary tract disease. A clinical study of 134 cases in Norway
+    authors: Eggertsdóttir AV, Lund HS, Krontveit R, Sørum H
+    year: 2007
+    doi: 10.1016/j.jfms.2007.06.003
+    url: https://pubmed.ncbi.nlm.nih.gov/17693110/
+    tier: 2
+  - id: hribova-2019
+    title: Causes of lower urinary tract disease in Czech cat population
+    authors: Hřibová B, Ceplecha V, Řeháková K, Proks P, Gabriel V, Kohoutová L, Crha M
+    year: 2019
+    doi: 10.2754/avb201988040433
+    url: https://actavet.vfu.cz/media/pdf/actavet_2019088040433.pdf
+    tier: 2
+  - id: defauw-2011
+    title: Risk factors and clinical presentation of cats with feline idiopathic cystitis
+    authors: Defauw PA, Van de Maele I, Duchateau L, Polis IE, Saunders JH, Daminet S
+    year: 2011
+    doi: 10.1016/j.jfms.2011.08.001
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10832981/
+    tier: 2
+  - id: sumner-2017
+    title: Urethral obstruction in male cats in some Northern United States shows regional seasonality
+    authors: Sumner JP, Rishniw M
+    year: 2017
+    doi: 10.1016/j.tvjl.2016.12.019
+    url: https://pubmed.ncbi.nlm.nih.gov/28190500/
+    tier: 2
 ---
 
 ## 一句话说明
@@ -85,6 +147,42 @@ sources:
 ## 在家照护
 
 环境调整的目的，是降低猫感到威胁的机会，并让它对资源有掌控感。其他下泌尿道疾病也会因比较容易喝到水、比较愿意经常排尿而受益。[^icatcare-lutd-2025|Environmental and behavioural considerations for management of lower urinary tract diseases] 猫砂盆要够大、进出容易。数量是猫的只数再加一。放在安静、猫主要活动的地方，每一层楼至少一个，远离食物和水。多数猫偏好细的、会结团的猫砂。至少每天铲一次，最好两次；每 1 到 2 周整盆清空，用温和的清洁剂洗过再以热水冲净。痛的时候，猫可能把疼痛和猫砂盆联系在一起。等症状过去、疼痛处理了，再提供新的盆和不同的猫砂，比发作当下硬换更好。[^icatcare-lutd-2025|Litter tray management]
+
+### 天气、季节与冬天
+
+2025 年共识列出的特发性膀胱炎危险因素，包括室内环境和家庭不稳定等，没有把季节、冬天或寒冷天气列进去。[^icatcare-lutd-2025|Risk factors] 环境威胁可以经由中枢威胁反应系统，引出特发性膀胱炎的症状。[^icatcare-lutd-2025|Feline idiopathic cystitis] 家庭不稳定是列出的危险因素之一。[^icatcare-lutd-2025|Risk factors]
+
+鼓励喝水和经常排尿，对结石、泌尿道感染和多种原因的尿道阻塞都可能有帮助。[^icatcare-lutd-2025|Environmental and behavioural considerations for management of lower urinary tract diseases] 水可以放在几个地方，也可以用饮水机；碗要定期清洗；合适时可喂湿粮。若不会因此拒吃，可在湿粮里加一点水。[^icatcare-lutd-2025|Box 12] 增加饮水量，对各种下泌尿道疾病都可能有帮助。[^icatcare-lutd-2025|Food and water bowls]
+
+能出门的猫，可以在室内另备猫砂盆，需要时使用，例如天气恶劣时。[^icatcare-lutd-2025|Litter tray management] 猫砂盆不够，可能让猫尿得比较少、憋尿比理想更久。[^icatcare-lutd-2025|Litter tray management]
+
+:::evidence-limited
+
+喂湿粮和增加饮水，可能有助减少特发性膀胱炎复发，但研究并非定论。[^icatcare-lutd-2025|Nutritional modifications]
+
+:::
+
+:::evidence-limited
+
+季节和天气的关联是观察性的，而且结果不一致。1967 到 1972 年渥太华一间诊所的 624 只猫，当时用的是旧伞状用语“猫泌尿综合征”，冬天病例较多，1 月到 4 月最高。作者把这个波动和寒冷天气连在一起，并写明寒冷扮演什么角色仍不清楚。文中提出的可能包括受寒、憋尿、以及饮食和饮水改变。那些说法在该研究里没有被检验。[^bernard-1978|Seasonal Incidence][^bernard-1978|Discussion]
+
+1964 到 1973 年北美教学医院的 4111 只猫，同样用旧用语，3 月有高峰，7 到 8 月下降。[^willeberg-1976|Abstract] 其后一项 22908 只下泌尿道疾病猫的教学医院资料，月份关联只是弱的：3 月最常诊断（优势比 1.10），8 月最少（优势比 0.76）。作者写明，春季的弱关联不太可能有生物学上的重要性。[^lekcharoensuk-2001|Results]
+
+新西兰的研究里，下泌尿道疾病和症状出现前一个月降雨日数偏多有正相关。[^jones-1997|Abstract] 2011 年以色列一项 82 只尿道阻塞猫的病例对照研究，季节之间、冷周和暖周、冷月和暖月、雨月和干月，就诊数都没有统计上显著的差别。作者写明，以色列的冬天可能不够冷，因而看不出效应。[^segev-2011|Season and weather][^segev-2011|Discussion]
+
+挪威一项 134 只猫的第一线病例里，34% 在冬天开始出现症状。作者写明冬天多于夏天，但差别不显著。[^eggertsdottir-2007|Background of the cats][^eggertsdottir-2007|Discussion] 捷克一项转诊资料里，冬天（30%）和夏天（30%）都比秋天（21%）和春天（19%）多。[^hribova-2019|Discussion] 比利时一项 64 只特发性膀胱炎猫的资料里，23% 至少有一次发作在冬春，31% 在夏秋。[^defauw-2011|Clinical presentations of FIC]
+
+2017 年美国北部八间诊所、2443 只尿道阻塞公猫的资料，4 月和 5 月就诊较多。春季高峰出现在东北，西北海岸没有。[^sumner-2017|Abstract]
+
+这些报告不能证明寒冷天气或冬天会造成特发性膀胱炎或尿道阻塞。[^bernard-1978|Discussion][^lekcharoensuk-2001|Results][^segev-2011|Season and weather][^defauw-2011|Clinical presentations of FIC][^hribova-2019|Discussion][^sumner-2017|Abstract]
+
+:::
+
+:::evidence-limited
+
+有假说认为，寒冷天气和活动减少、憋尿有关，尤其是在户外排尿的猫；寒冷本身也可能成为特发性膀胱炎的压力来源。以色列那项阻塞研究没有证实这个假说。[^segev-2011|Discussion] 比利时那项特发性膀胱炎资料里，病猫的饮水量低于对照猫。这是病例对照的关联，不是冬天的试验。[^defauw-2011|Comparison between the FIC group and the control group]
+
+:::
 
 结石拿掉或绕道之后，形成结石的条件还在，所以需要预防。无菌鸟粪石在猫最常见，预防是低镁、低磷、会酸化尿液的治疗用维持食物。酸化的目标在这份共识是尿液 pH 低于 6.5。[^acvim-urolith-2016|Urolith Prevention][^acvim-urolith-2016|Recommendation 3.1 Prevent Sterile Struvite Uroliths by Feeding Therapeutic Maintenance Foods with Low Magnesium and Phosphorus that Acidify Urine] 感染引起的鸟粪石，首要是清掉感染，而不是只靠食物。尿沉渣和 pH 不能代替细菌培养。[^acvim-urolith-2016|Recommendation 3.2 Primary Prevention of Infection-Induced Struvite Uroliths is Persistent Elimination of Urinary Tract Infection]
 
