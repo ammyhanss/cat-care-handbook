@@ -63,14 +63,16 @@ export const sidebar = [
       'diseases/infectious/fip',
     ),
   ]),
-  group(
-    '心血管',
-    'Cardiovascular',
-    '心血管',
-    '循環器',
-    [link('簡介', 'About this group', '简介', 'この分類', 'diseases/cardiovascular')],
-    true,
-  ),
+  group('心血管', 'Cardiovascular', '心血管', '循環器', [
+    link('簡介', 'About this group', '简介', 'この分類', 'diseases/cardiovascular'),
+    link(
+      '貓肥厚性心肌病',
+      'Feline hypertrophic cardiomyopathy',
+      '猫肥厚型心肌病',
+      '猫の肥大型心筋症',
+      'diseases/cardiovascular/hcm',
+    ),
+  ]),
   group('呼吸', 'Respiratory', '呼吸', '呼吸器', [
     link('簡介', 'About this group', '简介', 'この分類', 'diseases/respiratory'),
     link(

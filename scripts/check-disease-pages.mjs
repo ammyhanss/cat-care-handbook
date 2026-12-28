@@ -16,6 +16,7 @@ const QUESTION_PAGES = new Set([
   'diseases/oral/tooth-resorption.md',
   'diseases/oral/fcgs.md',
   'diseases/infectious/fip.md',
+  'diseases/cardiovascular/hcm.md',
 ]);
 
 export function extraContentErrors(rel, raw) {

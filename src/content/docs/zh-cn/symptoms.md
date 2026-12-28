@@ -5,27 +5,27 @@ description: 按常见症状找到相关疾病页和立刻就医的条件。对�
 
 这里把养猫人容易看见的变化，对到本站已经有的页面。对上一个症状，不代表就是那种病。同一种变化可以有很多原因。标成草稿的疾病页只有大纲。
 
-不确定时，用首页搜索再找一次，或直接看[立刻就医](./urgent/)。
+不确定时，用首页搜索再找一次，或直接看[立刻就医](../urgent/)。
 
 ## 流口水、口臭、吃东西痛
 
-可能和[慢性龈口炎](./diseases/oral/fcgs/)或[牙吸收](./diseases/oral/tooth-resorption/)有关，也见于口腔肿瘤、异物和肾病造成的口臭。大约一天几乎不吃，请当天就医。
+可能和[慢性龈口炎](../diseases/oral/fcgs/)或[牙吸收](../diseases/oral/tooth-resorption/)有关，也见于口腔肿瘤、异物和肾病造成的口臭。大约一天几乎不吃，请当天就医。
 
 ## 大约一天不吃
 
-不要只换猫粮再观察。见[立刻就医](./urgent/)。口腔痛、[传染性腹膜炎](./diseases/infectious/fip/)、肾病、糖尿病酮症酸中毒等都可能让猫停食。
+不要只换猫粮再观察。见[立刻就医](../urgent/)。口腔痛、[传染性腹膜炎](../diseases/infectious/fip/)、肾病、糖尿病酮症酸中毒等都可能让猫停食。
 
 ## 体重下降
 
-体重掉、食量却增加，要想到[甲状腺功能亢进](./diseases/endocrine/hyperthyroidism/)、[糖尿病](./diseases/endocrine/diabetes/)和肠道疾病。食量也下降时，范围更广，包括[慢性肾病](./diseases/urinary/ckd/)、[传染性腹膜炎](./diseases/infectious/fip/)和口腔疼痛。这些疾病页如果是草稿，不能用来判断你家的猫。
+体重掉、食量却增加，要想到[甲状腺功能亢进](../diseases/endocrine/hyperthyroidism/)、[糖尿病](../diseases/endocrine/diabetes/)和肠道疾病。食量也下降时，范围更广，包括[慢性肾病](../diseases/urinary/ckd/)、[传染性腹膜炎](../diseases/infectious/fip/)和口腔疼痛。这些疾病页如果是草稿，不能用来判断你家的猫。
 
 ## 喝水变多、尿量变多
 
-常见于[慢性肾病](./diseases/urinary/ckd/)、[糖尿病](./diseases/endocrine/diabetes/)和[甲状腺功能亢进](./diseases/endocrine/hyperthyroidism/)。需要验血和尿检，不能只靠饮水量诊断。突然完全没尿，见[立刻就医](./urgent/)。
+常见于[慢性肾病](../diseases/urinary/ckd/)、[糖尿病](../diseases/endocrine/diabetes/)和[甲状腺功能亢进](../diseases/endocrine/hyperthyroidism/)。需要验血和尿检，不能只靠饮水量诊断。突然完全没尿，见[立刻就医](../urgent/)。
 
 ## 排尿困难、血尿、频繁进出砂盆
 
-见[下泌尿道疾病与尿道阻塞](./diseases/urinary/flutd/)和[立刻就医](./urgent/)。公猫排不出尿是急诊。
+见[下泌尿道疾病与尿道阻塞](../diseases/urinary/flutd/)和[立刻就医](../urgent/)。公猫排不出尿是急诊。
 
 ## 呕吐
 
@@ -33,28 +33,28 @@ description: 按常见症状找到相关疾病页和立刻就医的条件。对�
 
 ## 打喷嚏、流鼻涕、眼睛分泌物
 
-见[上呼吸道感染](./diseases/respiratory/uri/)。张口呼吸、休息时呼吸费力，或完全不吃，改看[立刻就医](./urgent/)。
+见[上呼吸道感染](../diseases/respiratory/uri/)。张口呼吸、休息时呼吸费力，或完全不吃，改看[立刻就医](../urgent/)。呼吸费力也可以和[肥厚型心肌病](../diseases/cardiovascular/hcm/)的心力衰竭有关。
 
 ## 肚子变大、呼吸变快
 
-腹腔或胸腔积液可以是[传染性腹膜炎](./diseases/infectious/fip/)的表现，也可以是心脏、肝脏、出血或其他原因。呼吸变快或变费力时不要先抽液，直接急诊。
+腹腔或胸腔积液可以是[传染性腹膜炎](../diseases/infectious/fip/)的表现，也可以是[肥厚型心肌病](../diseases/cardiovascular/hcm/)这类心脏病、肝脏、出血或其他原因。呼吸变快或变费力时不要先抽液，直接急诊。
 
 ## 发烧、精神很差
 
-发烧不是一种病。年轻猫、多猫环境、持续发烧、积液或眼睛变化时，兽医会把[传染性腹膜炎](./diseases/infectious/fip/)放进考虑。血液里验到冠状病毒，本身不能诊断腹膜炎。
+发烧不是一种病。年轻猫、多猫环境、持续发烧、积液或眼睛变化时，兽医会把[传染性腹膜炎](../diseases/infectious/fip/)放进考虑。血液里验到冠状病毒，本身不能诊断腹膜炎。
 
 ## 眼睛变色、视力突然变差
 
-可能和[传染性腹膜炎](./diseases/infectious/fip/)的葡萄膜炎、高血压、角膜溃疡或上呼吸道病毒有关。眼睛突然痛、闭起来或变混浊，应尽快看兽医，不要点人类眼药水。
+可能和[传染性腹膜炎](../diseases/infectious/fip/)的葡萄膜炎、高血压、角膜溃疡或上呼吸道病毒有关。眼睛突然痛、闭起来或变混浊，应尽快看兽医，不要点人类眼药水。
 
 ## 走路不稳、抽搐
 
-见[立刻就医](./urgent/)和[传染性腹膜炎](./diseases/infectious/fip/)。也可能是中毒、高血压、低血糖或其他神经问题。
+见[立刻就医](../urgent/)和[传染性腹膜炎](../diseases/infectious/fip/)。也可能是中毒、高血压、低血糖或其他神经问题。
 
 ## 后肢突然瘫痪
 
-见[立刻就医](./urgent/)。这不是先观察到第二天的症状。
+见[立刻就医](../urgent/)。也可能和[肥厚型心肌病](../diseases/cardiovascular/hcm/)的动脉血栓有关。这不是先观察到第二天的症状。
 
 ## 可能吃了百合或毒物
 
-见[立刻就医](./urgent/)和[中毒与急症](./diseases/toxicology/)。不要等症状出现才打电话。
+见[立刻就医](../urgent/)和[中毒与急症](../diseases/toxicology/)。不要等症状出现才打电话。
