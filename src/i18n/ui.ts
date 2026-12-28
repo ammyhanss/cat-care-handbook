@@ -173,7 +173,7 @@ export const ui: Record<Lang, Copy> = {
     ],
     urgentMore: '看完整的立刻就醫說明',
     diseaseTitle: '疾病',
-    diseaseLead: '先從飼主最常遇到、也最需要分辨輕重的八種開始。標籤會標出草稿或已查文獻，以及建議的就醫時機。',
+    diseaseLead: '先從飼主最常遇到、也最需要分辨輕重的疾病開始。標籤會標出草稿或已查文獻，以及建議的就醫時機。',
     systemTitle: '依身體系統瀏覽',
     systemLead: '分類方式接近獸醫手冊。還沒寫到的系統只有簡介。',
     systems: systemMap('zh-TW'),
@@ -263,7 +263,7 @@ export const ui: Record<Lang, Copy> = {
     urgentMore: 'Read the full emergency list',
     diseaseTitle: 'Diseases',
     diseaseLead:
-      'These eight conditions are the first set: common, painful, or easy to underestimate. Badges show review status and how quickly to seek care.',
+      'These conditions are the first set: common, painful, or easy to underestimate. Badges show review status and how quickly to seek care.',
     systemTitle: 'Browse by body system',
     systemLead: 'The groups follow a veterinary handbook layout. Systems without a finished page have a short introduction only.',
     systems: systemMap('en'),
@@ -353,7 +353,7 @@ export const ui: Record<Lang, Copy> = {
     ],
     urgentMore: '看完整的立刻就医说明',
     diseaseTitle: '疾病',
-    diseaseLead: '先从养猫人最常遇到、也最需要分辨轻重的八种开始。标签会标出草稿或已查文献，以及建议的就医时机。',
+    diseaseLead: '先从养猫人最常遇到、也最需要分辨轻重的疾病开始。标签会标出草稿或已查文献，以及建议的就医时机。',
     systemTitle: '按身体系统浏览',
     systemLead: '分类方式接近兽医手册。还没写到的系统只有简介。',
     systems: systemMap('zh-CN'),
@@ -444,7 +444,7 @@ export const ui: Record<Lang, Copy> = {
     urgentMore: '直ちに受診する状態の一覧',
     diseaseTitle: '病気',
     diseaseLead:
-      '最初の八つは、飼い主が遭遇しやすく、軽重を見誤ってはいけない病気です。ラベルに確認状況と受診の目安を示します。',
+      '最初の病気は、飼い主が遭遇しやすく、軽重を見誤ってはいけないものです。ラベルに確認状況と受診の目安を示します。',
     systemTitle: '体の系統から見る',
     systemLead: '獣医学の手引きに近い分類です。まだ書いていない系統は短い案内だけです。',
     systems: systemMap('ja'),
@@ -537,4 +537,5 @@ export const diseaseOrder = [
   'diseases/endocrine/diabetes',
   'diseases/respiratory/uri',
   'diseases/oral/tooth-resorption',
+  'diseases/cardiovascular/hcm',
 ] as const;
